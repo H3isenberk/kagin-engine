@@ -1,0 +1,67 @@
+{
+  "schema": "kieskill/1",
+  "name": "automated-qa",
+  "version": "1.0.0",
+  "title": "Automated QA for Godot games",
+  "description": "Set up and run automated quality checks: headless tests, scenario assertions, constitution gates, smoke runs and crash triage.",
+  "keywords": [
+    "test",
+    "tests",
+    "qa",
+    "regression",
+    "smoke",
+    "ci",
+    "crash",
+    "assert",
+    "headless",
+    "bug"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_rules_check",
+      "kie_sim_run",
+      "godot_errors",
+      "godot_project_run",
+      "kie_history"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "test",
+        "tests",
+        "qa",
+        "regression",
+        "smoke",
+        "ci",
+        "crash",
+        "assert",
+        "headless",
+        "bug"
+      ],
+      "files": [
+        "**/tests/**",
+        "**/test_*.gd"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "add a regression test for the save crash",
+      "expect_activate": true
+    },
+    {
+      "task": "pick a color palette for the UI",
+      "expect_activate": false
+    }
+  ]
+}

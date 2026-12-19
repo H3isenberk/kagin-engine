@@ -1,0 +1,93 @@
+{
+  "schema": "kieskill/1",
+  "name": "blender-pbr-materials",
+  "version": "1.1.0",
+  "title": "PBR materials, textures and UVs for Godot",
+  "description": "Make Blender materials survive glTF into Godot: Principled BSDF channels, texture color spaces, normal maps, transparency, UV checks, and baking procedural or multi-slot materials to textures.",
+  "keywords": [
+    "pbr",
+    "texture",
+    "textures",
+    "normalmap",
+    "roughness",
+    "metallic",
+    "albedo",
+    "uv",
+    "uvs",
+    "unwrap",
+    "bake",
+    "baking",
+    "shader",
+    "normal"
+  ],
+  "engine": {
+    "godot": ">=4.3",
+    "blender": ">=4.2"
+  },
+  "permissions": {
+    "tools": [
+      "blender_material_report",
+      "blender_geometry_analyze",
+      "blender_bake",
+      "asset_add",
+      "asset_build",
+      "gltf_validate"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "pbr",
+        "texture",
+        "textures",
+        "normalmap",
+        "roughness",
+        "metallic",
+        "albedo",
+        "uv",
+        "uvs",
+        "unwrap",
+        "bake",
+        "baking",
+        "shader",
+        "normal"
+      ],
+      "files": [
+        "**/*.blend",
+        "**/*.png",
+        "**/*.jpg"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "the normal map looks wrong after import",
+      "expect_activate": true
+    },
+    {
+      "task": "why is the roughness texture too shiny in godot",
+      "expect_activate": true
+    },
+    {
+      "task": "bake the procedural rust shader to textures for godot",
+      "expect_activate": true
+    },
+    {
+      "task": "fix the save game loading crash",
+      "expect_activate": false
+    },
+    {
+      "task": "material shortage in the economy",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {
+    "blender-asset-pipeline": ">=1.0.0"
+  }
+}

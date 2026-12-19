@@ -1,0 +1,73 @@
+{
+  "schema": "kieskill/1",
+  "name": "godot-scene-editing-with-kie",
+  "version": "1.0.0",
+  "title": "Godot scene editing with KIE",
+  "description": "Inspect and change scenes in the running KIE editor through godot_* tools, safely and verifiably, instead of hand-editing .tscn files.",
+  "keywords": [
+    "scene",
+    "node",
+    "tscn",
+    "editor",
+    "inspector",
+    "property",
+    "godot_scene_tree",
+    "godot_node_set",
+    "hierarchy"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "godot_scene_tree",
+      "godot_node_get",
+      "godot_node_set",
+      "godot_node_create",
+      "godot_node_find",
+      "godot_scene_save",
+      "godot_undo",
+      "godot_errors"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "scene",
+        "node",
+        "tscn",
+        "editor",
+        "inspector",
+        "property",
+        "godot_scene_tree",
+        "godot_node_set",
+        "hierarchy"
+      ],
+      "files": [
+        "**/*.tscn",
+        "**/*.scn"
+      ]
+    }
+  },
+  "resources": [
+    {
+      "path": "reference/value-formats.md",
+      "description": "How JSON values map to Godot types for godot_node_set."
+    }
+  ],
+  "tests": [
+    {
+      "task": "move the Player node in main.tscn",
+      "expect_activate": true
+    },
+    {
+      "task": "write a shader for water",
+      "expect_activate": false
+    }
+  ]
+}

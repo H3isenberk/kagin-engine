@@ -1,0 +1,70 @@
+{
+  "schema": "kieskill/1",
+  "name": "blender-model-studio",
+  "version": "1.0.0",
+  "title": "Model Studio: build, measure and look",
+  "description": "Build game-ready 3D models in Blender from a recipe (no Python): parts, attachments, style materials, automatic checks for floating parts, and pictures to judge the result.",
+  "keywords": [
+    "model",
+    "3d model",
+    "mesh",
+    "blender",
+    "building model",
+    "prop",
+    "low poly",
+    "recipe",
+    "glb",
+    "tower"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "model_check",
+      "model_build",
+      "blender_look"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "model",
+        "3d model",
+        "mesh",
+        "blender",
+        "building model",
+        "prop",
+        "low poly",
+        "recipe",
+        "glb",
+        "tower"
+      ],
+      "files": [
+        "**/*.model.json",
+        "**/style.json"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "create a 3d model of a guard tower in blender",
+      "expect_activate": true
+    },
+    {
+      "task": "make a low poly water pump prop",
+      "expect_activate": true
+    },
+    {
+      "task": "fix the save game migration",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

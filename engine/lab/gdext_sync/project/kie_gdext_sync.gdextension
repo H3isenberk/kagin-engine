@@ -1,0 +1,11 @@
+[configuration]
+
+entry_symbol = "kie_gdext_sync_init"
+compatibility_minimum = "4.5"
+reloadable = false
+
+[libraries]
+
+linux.x86_64 = "res://bin/libkie_gdext_sync.so"
+linux.arm64 = "res://bin/libkie_gdext_sync.so"
+macos = "res://bin/libkie_gdext_sync.dylib"

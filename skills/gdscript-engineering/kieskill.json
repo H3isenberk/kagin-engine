@@ -1,0 +1,66 @@
+{
+  "schema": "kieskill/1",
+  "name": "gdscript-engineering",
+  "version": "1.0.0",
+  "title": "GDScript engineering",
+  "description": "Write idiomatic, typed, testable GDScript 4.x: structure, signals, resources, performance traps and headless tests.",
+  "keywords": [
+    "gdscript",
+    "script",
+    "signal",
+    "typed",
+    "class_name",
+    "autoload",
+    "resource",
+    "await",
+    "export"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_rules_check"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "gdscript",
+        "script",
+        "signal",
+        "typed",
+        "class_name",
+        "autoload",
+        "resource",
+        "await",
+        "export"
+      ],
+      "files": [
+        "**/*.gd"
+      ]
+    }
+  },
+  "resources": [
+    {
+      "path": "reference/review-checklist.md",
+      "description": "Checklist reviewers apply to GDScript changes."
+    }
+  ],
+  "tests": [
+    {
+      "task": "refactor the player script to use typed signals",
+      "expect_activate": true
+    },
+    {
+      "task": "compress textures for mobile",
+      "expect_activate": false
+    }
+  ]
+}

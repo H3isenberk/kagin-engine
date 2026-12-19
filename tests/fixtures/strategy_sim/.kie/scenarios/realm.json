@@ -1,0 +1,10 @@
+{
+  "name": "realm",
+  "scene": "res://sim/realm/realm_runner.tscn",
+  "frames": 720,
+  "seeds": [1, 2, 3, 4],
+  "params": { "drought_chance": [0.006], "granary": [false, true] },
+  "determinism": true,
+  "world": { "sample": 30 },
+  "assert": [ { "metric": "population", "agg": "min", "op": ">", "value": 0 } ]
+}

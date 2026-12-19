@@ -1,0 +1,1999 @@
+{
+  "repository": "godot_voxel",
+  "head": "5c13111d4589f0a2b0ea7fb07837776ab714230b",
+  "tasks": 30,
+  "skipped_recent": 30,
+  "budget": 8000,
+  "token_method": "estimated, 4 characters per token",
+  "cost": {
+    "indexed_files": 1118,
+    "first_index_ms": 820,
+    "median_reindex_ms": 199,
+    "median_history_ms": 81,
+    "peak_rss_mb": 393
+  },
+  "summary": {
+    "navigation": {
+      "mean_recall": 0.54,
+      "mean_precision": 0.015,
+      "mean_tokens": 612405,
+      "median_tokens": 604453,
+      "mean_items": 172,
+      "median_ms": 49.8
+    },
+    "lexical": {
+      "mean_recall": 0.249,
+      "mean_precision": 0.067,
+      "mean_tokens": 21296,
+      "median_tokens": 16664,
+      "mean_items": 10,
+      "median_ms": 3.3
+    },
+    "symbol": {
+      "mean_recall": 0.249,
+      "mean_precision": 0.067,
+      "mean_tokens": 27190,
+      "median_tokens": 23327,
+      "mean_items": 10,
+      "median_ms": 3.7
+    },
+    "v3": {
+      "mean_recall": 0.275,
+      "mean_recall_content": 0.275,
+      "mean_precision": 0.058,
+      "mean_tokens": 7964,
+      "median_tokens": 7963,
+      "mean_items": 14.3,
+      "median_ms": 7.4,
+      "mean_redundancy": 0.093,
+      "tasks_all_gold_found": 3,
+      "tasks_no_gold_found": 15
+    },
+    "hybrid": {
+      "mean_recall": 0.393,
+      "mean_recall_content": 0.393,
+      "mean_precision": 0.067,
+      "mean_tokens": 7969,
+      "median_tokens": 7973,
+      "mean_items": 16.7,
+      "median_ms": 147.6,
+      "mean_redundancy": 0.069,
+      "tasks_all_gold_found": 6,
+      "tasks_no_gold_found": 13
+    },
+    "adaptive": {
+      "mean_recall": 0.497,
+      "mean_recall_content": 0.294,
+      "mean_precision": 0.03,
+      "mean_tokens": 7571,
+      "median_tokens": 7529,
+      "mean_items": 51.3,
+      "median_ms": 152.3,
+      "mean_redundancy": 0.061,
+      "tasks_all_gold_found": 12,
+      "tasks_no_gold_found": 12
+    }
+  },
+  "rows": [
+    {
+      "commit": "0983eb11c1",
+      "task": "Fix more stuff for extension builds",
+      "gold": 4,
+      "s": {
+        "navigation": {
+          "recall": 0.75,
+          "precision": 0.008746355685131196,
+          "tokens": 676853,
+          "items": 343,
+          "ms": 55
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 16404,
+          "items": 10,
+          "ms": 12.4
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 16404,
+          "items": 10,
+          "ms": 6
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7941,
+          "items": 16,
+          "ms": 7.6,
+          "recall_content": 0,
+          "content_items": 16,
+          "redundancy": 0.089,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7965,
+          "items": 17,
+          "ms": 72,
+          "recall_content": 0,
+          "content_items": 17,
+          "redundancy": 0.085,
+          "confidence": 0.84,
+          "missed_ranked": 1
+        },
+        "adaptive": {
+          "recall": 0.25,
+          "precision": 0.019230769230769232,
+          "tokens": 7264,
+          "items": 52,
+          "ms": 84.3,
+          "recall_content": 0,
+          "content_items": 12,
+          "redundancy": 0.067,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "d13dc9c773",
+      "task": "Fix use of random in extension builds",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 0.5,
+          "precision": 0.002793296089385475,
+          "tokens": 756566,
+          "items": 358,
+          "ms": 50.9
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 13219,
+          "items": 10,
+          "ms": 3.1
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 23484,
+          "items": 10,
+          "ms": 3.7
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7965,
+          "items": 12,
+          "ms": 6.7,
+          "recall_content": 0,
+          "content_items": 12,
+          "redundancy": 0.035,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "precision": 0.0625,
+          "tokens": 7976,
+          "items": 16,
+          "ms": 94.6,
+          "recall_content": 0.5,
+          "content_items": 16,
+          "redundancy": 0.091,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0.5,
+          "precision": 0.02,
+          "tokens": 7272,
+          "items": 50,
+          "ms": 88,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.112,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "0b1511f515",
+      "task": "Fix missing headers for extension builds",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 464382,
+          "items": 78,
+          "ms": 45.8
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 17208,
+          "items": 10,
+          "ms": 6.8
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 31155,
+          "items": 10,
+          "ms": 4.6
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7897,
+          "items": 14,
+          "ms": 9.2,
+          "recall_content": 0,
+          "content_items": 14,
+          "redundancy": 0.089,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7934,
+          "items": 16,
+          "ms": 102.1,
+          "recall_content": 0,
+          "content_items": 16,
+          "redundancy": 0.066,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7288,
+          "items": 50,
+          "ms": 101.6,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.072,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "cac71f3e40",
+      "task": "Fix method due to differences in extension builds",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 0.5,
+          "precision": 0.007936507936507936,
+          "tokens": 693827,
+          "items": 126,
+          "ms": 47.1
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 14932,
+          "items": 10,
+          "ms": 3.8
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 21467,
+          "items": 10,
+          "ms": 4.1
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7953,
+          "items": 13,
+          "ms": 9.7,
+          "recall_content": 0,
+          "content_items": 13,
+          "redundancy": 0.082,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7975,
+          "items": 16,
+          "ms": 195.3,
+          "recall_content": 0,
+          "content_items": 16,
+          "redundancy": 0.064,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7517,
+          "items": 50,
+          "ms": 209.7,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.074,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "e58a893215",
+      "task": "Fix missing header for extension builds",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 565652,
+          "items": 108,
+          "ms": 47.6
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 10704,
+          "items": 10,
+          "ms": 3.2
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 22524,
+          "items": 10,
+          "ms": 3.5
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7943,
+          "items": 16,
+          "ms": 7.4,
+          "recall_content": 0,
+          "content_items": 16,
+          "redundancy": 0.087,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7941,
+          "items": 18,
+          "ms": 124.3,
+          "recall_content": 0,
+          "content_items": 18,
+          "redundancy": 0.075,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7461,
+          "items": 51,
+          "ms": 119.3,
+          "recall_content": 0,
+          "content_items": 11,
+          "redundancy": 0.082,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "9f6111a4ee",
+      "task": "PackedArray.write doesn't exist in GodotCpp",
+      "gold": 3,
+      "s": {
+        "navigation": {
+          "recall": 0.6666666666666666,
+          "precision": 0.006578947368421052,
+          "tokens": 1002945,
+          "items": 304,
+          "ms": 51.7
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 6634,
+          "items": 10,
+          "ms": 7.2
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 6634,
+          "items": 10,
+          "ms": 7.1
+        },
+        "v3": {
+          "recall": 0.3333333333333333,
+          "precision": 0.05555555555555555,
+          "tokens": 7963,
+          "items": 18,
+          "ms": 12.8,
+          "recall_content": 0.3333333333333333,
+          "content_items": 18,
+          "redundancy": 0.19,
+          "confidence": 0.53,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.3333333333333333,
+          "precision": 0.05555555555555555,
+          "tokens": 7991,
+          "items": 18,
+          "ms": 156.8,
+          "recall_content": 0.3333333333333333,
+          "content_items": 18,
+          "redundancy": 0.127,
+          "confidence": 0.53,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0.3333333333333333,
+          "precision": 0.019230769230769232,
+          "tokens": 7873,
+          "items": 52,
+          "ms": 199.3,
+          "recall_content": 0.3333333333333333,
+          "content_items": 12,
+          "redundancy": 0.141,
+          "confidence": 0.53,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "66196ec8da",
+      "task": "Fix forward declarations in extension builds",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 465214,
+          "items": 137,
+          "ms": 56.8
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 16664,
+          "items": 10,
+          "ms": 3.3
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 14561,
+          "items": 10,
+          "ms": 3.4
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7987,
+          "items": 19,
+          "ms": 4.6,
+          "recall_content": 0,
+          "content_items": 19,
+          "redundancy": 0.148,
+          "confidence": 0.86,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7994,
+          "items": 19,
+          "ms": 71.4,
+          "recall_content": 0,
+          "content_items": 19,
+          "redundancy": 0.116,
+          "confidence": 0.86,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7418,
+          "items": 50,
+          "ms": 94.8,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.084,
+          "confidence": 0.86,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "7cc30ca7e3",
+      "task": "Fix missing header in extension builds",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 565652,
+          "items": 108,
+          "ms": 48.2
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 10704,
+          "items": 10,
+          "ms": 3.4
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 22524,
+          "items": 10,
+          "ms": 3.5
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7943,
+          "items": 16,
+          "ms": 7.2,
+          "recall_content": 0,
+          "content_items": 16,
+          "redundancy": 0.087,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7941,
+          "items": 18,
+          "ms": 142.3,
+          "recall_content": 0,
+          "content_items": 18,
+          "redundancy": 0.075,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7461,
+          "items": 51,
+          "ms": 142.8,
+          "recall_content": 0,
+          "content_items": 11,
+          "redundancy": 0.082,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "a7d1c51eb0",
+      "task": "TTR isn't a thing in GodotCpp, AFAIK",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.0044444444444444444,
+          "tokens": 935407,
+          "items": 225,
+          "ms": 50.5
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 4310,
+          "items": 10,
+          "ms": 5.2
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 26011,
+          "items": 10,
+          "ms": 5.9
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7954,
+          "items": 19,
+          "ms": 11.2,
+          "recall_content": 0,
+          "content_items": 19,
+          "redundancy": 0.168,
+          "confidence": 0.47,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05,
+          "tokens": 8000,
+          "items": 20,
+          "ms": 139.2,
+          "recall_content": 1,
+          "content_items": 20,
+          "redundancy": 0.117,
+          "confidence": 0.47,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.01818181818181818,
+          "tokens": 7992,
+          "items": 55,
+          "ms": 185.2,
+          "recall_content": 0,
+          "content_items": 15,
+          "redundancy": 0.089,
+          "confidence": 0.47,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "a268b04276",
+      "task": "Fix usage of SNAME in extension builds",
+      "gold": 3,
+      "s": {
+        "navigation": {
+          "recall": 0.3333333333333333,
+          "precision": 0.008403361344537815,
+          "tokens": 588968,
+          "items": 119,
+          "ms": 60.8
+        },
+        "lexical": {
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "tokens": 10286,
+          "items": 10,
+          "ms": 6.3
+        },
+        "symbol": {
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "tokens": 32879,
+          "items": 10,
+          "ms": 4.2
+        },
+        "v3": {
+          "recall": 0.3333333333333333,
+          "precision": 0.07692307692307693,
+          "tokens": 7965,
+          "items": 13,
+          "ms": 6.8,
+          "recall_content": 0.3333333333333333,
+          "content_items": 13,
+          "redundancy": 0.097,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.3333333333333333,
+          "precision": 0.06666666666666667,
+          "tokens": 7978,
+          "items": 15,
+          "ms": 155.4,
+          "recall_content": 0.3333333333333333,
+          "content_items": 15,
+          "redundancy": 0.058,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0.3333333333333333,
+          "precision": 0.0196078431372549,
+          "tokens": 7750,
+          "items": 51,
+          "ms": 133.3,
+          "recall_content": 0.3333333333333333,
+          "content_items": 11,
+          "redundancy": 0.032,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "5c948806d1",
+      "task": "Fix missing header in extension builds",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 565652,
+          "items": 108,
+          "ms": 43.9
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 10704,
+          "items": 10,
+          "ms": 3.3
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 22524,
+          "items": 10,
+          "ms": 4.4
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7943,
+          "items": 16,
+          "ms": 9.8,
+          "recall_content": 0,
+          "content_items": 16,
+          "redundancy": 0.087,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7941,
+          "items": 18,
+          "ms": 118.9,
+          "recall_content": 0,
+          "content_items": 18,
+          "redundancy": 0.075,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7461,
+          "items": 51,
+          "ms": 114.1,
+          "recall_content": 0,
+          "content_items": 11,
+          "redundancy": 0.082,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "4a8efc0721",
+      "task": "Fix required header in extension builds",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 695138,
+          "items": 134,
+          "ms": 39.8
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 18679,
+          "items": 10,
+          "ms": 3.3
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 23327,
+          "items": 10,
+          "ms": 5.6
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7994,
+          "items": 14,
+          "ms": 5.8,
+          "recall_content": 0,
+          "content_items": 14,
+          "redundancy": 0.048,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7970,
+          "items": 16,
+          "ms": 109.8,
+          "recall_content": 0,
+          "content_items": 16,
+          "redundancy": 0.044,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7361,
+          "items": 50,
+          "ms": 109.3,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.037,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "72b8717e2b",
+      "task": "Fix compiling on platforms without FN2",
+      "gold": 3,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 311643,
+          "items": 78,
+          "ms": 49.8
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 9407,
+          "items": 10,
+          "ms": 2.4
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 9407,
+          "items": 10,
+          "ms": 2.3
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7950,
+          "items": 22,
+          "ms": 3.5,
+          "recall_content": 0,
+          "content_items": 22,
+          "redundancy": 0.117,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7985,
+          "items": 17,
+          "ms": 127.4,
+          "recall_content": 0,
+          "content_items": 17,
+          "redundancy": 0.06,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7800,
+          "items": 52,
+          "ms": 145.5,
+          "recall_content": 0,
+          "content_items": 12,
+          "redundancy": 0.07,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "e98fb902c6",
+      "task": "Fixes for extension builds",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 625447,
+          "items": 321,
+          "ms": 49.4
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 8907,
+          "items": 10,
+          "ms": 2.7
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 17456,
+          "items": 10,
+          "ms": 2.3
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7959,
+          "items": 16,
+          "ms": 4.2,
+          "recall_content": 0,
+          "content_items": 16,
+          "redundancy": 0.065,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7957,
+          "items": 15,
+          "ms": 41.1,
+          "recall_content": 0,
+          "content_items": 15,
+          "redundancy": 0.077,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7584,
+          "items": 51,
+          "ms": 41.8,
+          "recall_content": 0,
+          "content_items": 11,
+          "redundancy": 0.075,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "151bad80ff",
+      "task": "Fix header shouldn't be included in some builds.",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.020833333333333332,
+          "tokens": 291357,
+          "items": 48,
+          "ms": 49.2
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 23672,
+          "items": 10,
+          "ms": 5.4
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 29596,
+          "items": 10,
+          "ms": 7.5
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.08333333333333333,
+          "tokens": 8000,
+          "items": 12,
+          "ms": 10,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.094,
+          "confidence": 0.63,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.0625,
+          "tokens": 7970,
+          "items": 16,
+          "ms": 141,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.05,
+          "confidence": 0.78,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.0196078431372549,
+          "tokens": 7578,
+          "items": 51,
+          "ms": 148.1,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.056,
+          "confidence": 0.78,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "832c1fd57a",
+      "task": "Header changes for extension builds",
+      "gold": 5,
+      "s": {
+        "navigation": {
+          "recall": 0.2,
+          "precision": 0.0029069767441860465,
+          "tokens": 707561,
+          "items": 344,
+          "ms": 55.9
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 28075,
+          "items": 10,
+          "ms": 3.8
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 37055,
+          "items": 10,
+          "ms": 3.7
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7977,
+          "items": 13,
+          "ms": 6.7,
+          "recall_content": 0,
+          "content_items": 13,
+          "redundancy": 0.047,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7965,
+          "items": 15,
+          "ms": 93.2,
+          "recall_content": 0,
+          "content_items": 15,
+          "redundancy": 0.03,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7409,
+          "items": 50,
+          "ms": 96.2,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.025,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "2c16c6b6ce",
+      "task": "Move noise analysis stuff to another folder",
+      "gold": 4,
+      "s": {
+        "navigation": {
+          "recall": 0.75,
+          "precision": 0.03529411764705882,
+          "tokens": 372928,
+          "items": 85,
+          "ms": 49.8
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.2,
+          "tokens": 7242,
+          "items": 10,
+          "ms": 6.3
+        },
+        "symbol": {
+          "recall": 0.5,
+          "precision": 0.2,
+          "tokens": 7242,
+          "items": 10,
+          "ms": 5.3
+        },
+        "v3": {
+          "recall": 0.75,
+          "precision": 0.21428571428571427,
+          "tokens": 7996,
+          "items": 14,
+          "ms": 8.3,
+          "recall_content": 0.75,
+          "content_items": 14,
+          "redundancy": 0.141,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.75,
+          "precision": 0.16666666666666666,
+          "tokens": 7982,
+          "items": 18,
+          "ms": 147.6,
+          "recall_content": 0.75,
+          "content_items": 18,
+          "redundancy": 0.085,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0.75,
+          "precision": 0.05555555555555555,
+          "tokens": 7935,
+          "items": 54,
+          "ms": 132.8,
+          "recall_content": 0.75,
+          "content_items": 14,
+          "redundancy": 0.09,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "5fe0ae1733",
+      "task": "Fix FNL cellular range wasn't properly estimated with a fractal",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.046511627906976744,
+          "tokens": 219980,
+          "items": 43,
+          "ms": 42.1
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 77365,
+          "items": 10,
+          "ms": 3
+        },
+        "symbol": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 77365,
+          "items": 10,
+          "ms": 3.7
+        },
+        "v3": {
+          "recall": 0.5,
+          "precision": 0.06666666666666667,
+          "tokens": 7961,
+          "items": 15,
+          "ms": 9,
+          "recall_content": 0.5,
+          "content_items": 15,
+          "redundancy": 0.148,
+          "confidence": 0.61,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.10526315789473684,
+          "tokens": 7967,
+          "items": 19,
+          "ms": 172,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.053,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.0392156862745098,
+          "tokens": 7529,
+          "items": 51,
+          "ms": 173.1,
+          "recall_content": 0.5,
+          "content_items": 11,
+          "redundancy": 0.032,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "3c7ccaf855",
+      "task": "Show actual min/max on outputs connected to preview nodes",
+      "gold": 7,
+      "s": {
+        "navigation": {
+          "recall": 0.5714285714285714,
+          "precision": 0.027972027972027972,
+          "tokens": 775508,
+          "items": 143,
+          "ms": 48.1
+        },
+        "lexical": {
+          "recall": 0.2857142857142857,
+          "precision": 0.2,
+          "tokens": 48991,
+          "items": 10,
+          "ms": 6.3
+        },
+        "symbol": {
+          "recall": 0.2857142857142857,
+          "precision": 0.2,
+          "tokens": 48991,
+          "items": 10,
+          "ms": 5.1
+        },
+        "v3": {
+          "recall": 0.14285714285714285,
+          "precision": 0.1111111111111111,
+          "tokens": 7944,
+          "items": 9,
+          "ms": 10.2,
+          "recall_content": 0.14285714285714285,
+          "content_items": 9,
+          "redundancy": 0.077,
+          "confidence": 0.83,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 0.5714285714285714,
+          "precision": 0.2857142857142857,
+          "tokens": 7972,
+          "items": 14,
+          "ms": 216,
+          "recall_content": 0.5714285714285714,
+          "content_items": 14,
+          "redundancy": 0.008,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.14,
+          "tokens": 7789,
+          "items": 50,
+          "ms": 224.9,
+          "recall_content": 0.14285714285714285,
+          "content_items": 10,
+          "redundancy": 0.005,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "65bea43a6a",
+      "task": "Workaround annoying disappearance of range analysis 3D gizmo",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 0.5,
+          "precision": 0.01639344262295082,
+          "tokens": 356615,
+          "items": 61,
+          "ms": 45.5
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 24993,
+          "items": 10,
+          "ms": 3.1
+        },
+        "symbol": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 53278,
+          "items": 10,
+          "ms": 4.2
+        },
+        "v3": {
+          "recall": 0.5,
+          "precision": 0.06666666666666667,
+          "tokens": 7987,
+          "items": 15,
+          "ms": 10,
+          "recall_content": 0.5,
+          "content_items": 15,
+          "redundancy": 0.129,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "precision": 0.0625,
+          "tokens": 7973,
+          "items": 16,
+          "ms": 194.1,
+          "recall_content": 0.5,
+          "content_items": 16,
+          "redundancy": 0.089,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.038461538461538464,
+          "tokens": 7818,
+          "items": 52,
+          "ms": 163,
+          "recall_content": 0.5,
+          "content_items": 12,
+          "redundancy": 0.034,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "88956e07d8",
+      "task": "Fix building with latest Godot",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.0027359781121751026,
+          "tokens": 1286251,
+          "items": 731,
+          "ms": 59.1
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 21768,
+          "items": 10,
+          "ms": 2.5
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 26819,
+          "items": 10,
+          "ms": 2.7
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7951,
+          "items": 19,
+          "ms": 5.8,
+          "recall_content": 0,
+          "content_items": 19,
+          "redundancy": 0.059,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7942,
+          "items": 17,
+          "ms": 57.1,
+          "recall_content": 0,
+          "content_items": 17,
+          "redundancy": 0.039,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 6944,
+          "items": 52,
+          "ms": 58.2,
+          "recall_content": 0,
+          "content_items": 12,
+          "redundancy": 0.024,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "e7ff0b0309",
+      "task": "Didn't gain much from inlining",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 612565,
+          "items": 98,
+          "ms": 47.1
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 46382,
+          "items": 10,
+          "ms": 2.5
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 46382,
+          "items": 10,
+          "ms": 2.3
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7948,
+          "items": 9,
+          "ms": 7.1,
+          "recall_content": 0,
+          "content_items": 9,
+          "redundancy": 0.11,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7986,
+          "items": 14,
+          "ms": 268.1,
+          "recall_content": 0,
+          "content_items": 14,
+          "redundancy": 0.128,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7199,
+          "items": 50,
+          "ms": 272.1,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.074,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "5a3f3e8f16",
+      "task": "Stop using RGB8 textures",
+      "gold": 8,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.09411764705882353,
+          "tokens": 443671,
+          "items": 85,
+          "ms": 51.4
+        },
+        "lexical": {
+          "recall": 0.375,
+          "precision": 0.3,
+          "tokens": 65145,
+          "items": 10,
+          "ms": 5.4
+        },
+        "symbol": {
+          "recall": 0.375,
+          "precision": 0.3,
+          "tokens": 66164,
+          "items": 10,
+          "ms": 2.6
+        },
+        "v3": {
+          "recall": 0.375,
+          "precision": 0.21428571428571427,
+          "tokens": 7972,
+          "items": 14,
+          "ms": 6.8,
+          "recall_content": 0.375,
+          "content_items": 14,
+          "redundancy": 0.069,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "precision": 0.25,
+          "tokens": 7989,
+          "items": 16,
+          "ms": 183,
+          "recall_content": 0.5,
+          "content_items": 16,
+          "redundancy": 0.041,
+          "confidence": 0.85,
+          "missed_ranked": 1
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.15384615384615385,
+          "tokens": 7505,
+          "items": 52,
+          "ms": 182.9,
+          "recall_content": 0.5,
+          "content_items": 12,
+          "redundancy": 0.027,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "b3e4719901",
+      "task": "Move GPU generation support check to rendering utilities",
+      "gold": 4,
+      "s": {
+        "navigation": {
+          "recall": 0.75,
+          "precision": 0.023809523809523808,
+          "tokens": 604453,
+          "items": 126,
+          "ms": 55.7
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.2,
+          "tokens": 29238,
+          "items": 10,
+          "ms": 3.5
+        },
+        "symbol": {
+          "recall": 0.5,
+          "precision": 0.2,
+          "tokens": 29238,
+          "items": 10,
+          "ms": 4.8
+        },
+        "v3": {
+          "recall": 0.5,
+          "precision": 0.18181818181818182,
+          "tokens": 7956,
+          "items": 11,
+          "ms": 10.6,
+          "recall_content": 0.5,
+          "content_items": 11,
+          "redundancy": 0.039,
+          "confidence": 0.72,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.75,
+          "precision": 0.17647058823529413,
+          "tokens": 7933,
+          "items": 17,
+          "ms": 208.7,
+          "recall_content": 0.75,
+          "content_items": 17,
+          "redundancy": 0.033,
+          "confidence": 0.72,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.07547169811320754,
+          "tokens": 7481,
+          "items": 53,
+          "ms": 202.7,
+          "recall_content": 0.75,
+          "content_items": 13,
+          "redundancy": 0.018,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "ca141e8bfd",
+      "task": "Fix GPU unsupported warning timing",
+      "gold": 5,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.05747126436781609,
+          "tokens": 554614,
+          "items": 87,
+          "ms": 53.3
+        },
+        "lexical": {
+          "recall": 0.4,
+          "precision": 0.2,
+          "tokens": 17163,
+          "items": 10,
+          "ms": 2.5
+        },
+        "symbol": {
+          "recall": 0.4,
+          "precision": 0.2,
+          "tokens": 17163,
+          "items": 10,
+          "ms": 2.6
+        },
+        "v3": {
+          "recall": 0.4,
+          "precision": 0.18181818181818182,
+          "tokens": 7993,
+          "items": 11,
+          "ms": 5.3,
+          "recall_content": 0.4,
+          "content_items": 11,
+          "redundancy": 0.064,
+          "confidence": 0.4,
+          "missed_ranked": 2
+        },
+        "hybrid": {
+          "recall": 0.8,
+          "precision": 0.25,
+          "tokens": 7986,
+          "items": 16,
+          "ms": 188.4,
+          "recall_content": 0.8,
+          "content_items": 16,
+          "redundancy": 0.071,
+          "confidence": 0.62,
+          "missed_ranked": 1
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.09803921568627451,
+          "tokens": 7692,
+          "items": 51,
+          "ms": 190.7,
+          "recall_content": 0.6,
+          "content_items": 11,
+          "redundancy": 0.076,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "91e3e53d05",
+      "task": "Fix compiling without GPU",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.016129032258064516,
+          "tokens": 461513,
+          "items": 124,
+          "ms": 43.2
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 18687,
+          "items": 10,
+          "ms": 1.7
+        },
+        "symbol": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 18687,
+          "items": 10,
+          "ms": 1.5
+        },
+        "v3": {
+          "recall": 0.5,
+          "precision": 0.09090909090909091,
+          "tokens": 7975,
+          "items": 11,
+          "ms": 3.4,
+          "recall_content": 0.5,
+          "content_items": 11,
+          "redundancy": 0.068,
+          "confidence": 0.82,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "precision": 0.05555555555555555,
+          "tokens": 7985,
+          "items": 18,
+          "ms": 170.6,
+          "recall_content": 0.5,
+          "content_items": 18,
+          "redundancy": 0.073,
+          "confidence": 0.82,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.0392156862745098,
+          "tokens": 7592,
+          "items": 51,
+          "ms": 160.3,
+          "recall_content": 0.5,
+          "content_items": 11,
+          "redundancy": 0.076,
+          "confidence": 0.82,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "506c95c835",
+      "task": "Use assertions for shader cache load failures",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.004219409282700422,
+          "tokens": 817008,
+          "items": 237,
+          "ms": 57.5
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 9643,
+          "items": 10,
+          "ms": 3
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 9643,
+          "items": 10,
+          "ms": 4.3
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.07692307692307693,
+          "tokens": 7996,
+          "items": 13,
+          "ms": 7.9,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.118,
+          "confidence": 0.69,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.0625,
+          "tokens": 7995,
+          "items": 16,
+          "ms": 170.3,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.089,
+          "confidence": 0.69,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.02040816326530612,
+          "tokens": 7997,
+          "items": 49,
+          "ms": 175.4,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.061,
+          "confidence": 0.69,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "2586a9519c",
+      "task": "Clean up compute shader cache initialization",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.006666666666666667,
+          "tokens": 764833,
+          "items": 150,
+          "ms": 50.9
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 11231,
+          "items": 10,
+          "ms": 2.8
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 17191,
+          "items": 10,
+          "ms": 3.5
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.07692307692307693,
+          "tokens": 7976,
+          "items": 13,
+          "ms": 8.3,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.084,
+          "confidence": 0.58,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.058823529411764705,
+          "tokens": 7971,
+          "items": 17,
+          "ms": 146.5,
+          "recall_content": 1,
+          "content_items": 17,
+          "redundancy": 0.044,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.0196078431372549,
+          "tokens": 7890,
+          "items": 51,
+          "ms": 152.3,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.045,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "fd6618ee76",
+      "task": "Cache compute shader RD binaries",
+      "gold": 4,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.01904761904761905,
+          "tokens": 879378,
+          "items": 210,
+          "ms": 51.9
+        },
+        "lexical": {
+          "recall": 0.25,
+          "precision": 0.1,
+          "tokens": 10170,
+          "items": 10,
+          "ms": 3.2
+        },
+        "symbol": {
+          "recall": 0.25,
+          "precision": 0.1,
+          "tokens": 10170,
+          "items": 10,
+          "ms": 3.4
+        },
+        "v3": {
+          "recall": 0.25,
+          "precision": 0.09090909090909091,
+          "tokens": 7980,
+          "items": 11,
+          "ms": 6.2,
+          "recall_content": 0.25,
+          "content_items": 11,
+          "redundancy": 0.078,
+          "confidence": 0.67,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.25,
+          "precision": 0.058823529411764705,
+          "tokens": 7939,
+          "items": 17,
+          "ms": 158,
+          "recall_content": 0.25,
+          "content_items": 17,
+          "redundancy": 0.056,
+          "confidence": 0.67,
+          "missed_ranked": 1
+        },
+        "adaptive": {
+          "recall": 0.75,
+          "precision": 0.05660377358490566,
+          "tokens": 7868,
+          "items": 53,
+          "ms": 161,
+          "recall_content": 0.25,
+          "content_items": 13,
+          "redundancy": 0.043,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "4a9d311446",
+      "task": "Fix incorrect serialization when using compression modes",
+      "gold": 3,
+      "s": {
+        "navigation": {
+          "recall": 0.6666666666666666,
+          "precision": 0.05,
+          "tokens": 310567,
+          "items": 40,
+          "ms": 45.4
+        },
+        "lexical": {
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "tokens": 30365,
+          "items": 10,
+          "ms": 2.5
+        },
+        "symbol": {
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "tokens": 30365,
+          "items": 10,
+          "ms": 2.9
+        },
+        "v3": {
+          "recall": 0.6666666666666666,
+          "precision": 0.14285714285714285,
+          "tokens": 7953,
+          "items": 14,
+          "ms": 6.4,
+          "recall_content": 0.6666666666666666,
+          "content_items": 14,
+          "redundancy": 0.087,
+          "confidence": 0.86,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.17647058823529413,
+          "tokens": 7976,
+          "items": 17,
+          "ms": 216.3,
+          "recall_content": 1,
+          "content_items": 17,
+          "redundancy": 0.042,
+          "confidence": 0.86,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.057692307692307696,
+          "tokens": 7399,
+          "items": 52,
+          "ms": 226.3,
+          "recall_content": 0.6666666666666666,
+          "content_items": 12,
+          "redundancy": 0.032,
+          "confidence": 0.86,
+          "missed_ranked": 0
+        }
+      }
+    }
+  ]
+}

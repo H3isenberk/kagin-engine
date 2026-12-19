@@ -1,0 +1,69 @@
+{
+  "schema": "kieskill/1",
+  "name": "localization-and-text",
+  "version": "1.0.0",
+  "title": "Localization and text",
+  "description": "Prepare a game for several languages: keys, plurals, formatting, fonts, text growth and checks for missing translations.",
+  "keywords": [
+    "localization",
+    "localisation",
+    "translation",
+    "translate",
+    "language",
+    "locale",
+    "plural",
+    "font fallback",
+    "i18n"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_rules_check"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "localization",
+        "localisation",
+        "translation",
+        "translate",
+        "language",
+        "locale",
+        "plural",
+        "font fallback",
+        "i18n"
+      ],
+      "files": [
+        "**/*.po",
+        "**/*.csv",
+        "**/locale/**",
+        "**/text/**"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "add turkish translation and plural rules",
+      "expect_activate": true
+    },
+    {
+      "task": "missing translation keys in the german language",
+      "expect_activate": true
+    },
+    {
+      "task": "increase tank armor",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

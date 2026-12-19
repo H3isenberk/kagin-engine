@@ -1,0 +1,71 @@
+{
+  "schema": "kieskill/1",
+  "name": "failure-analysis-with-kie",
+  "version": "1.0.0",
+  "title": "Failure analysis with the Cause Finder",
+  "description": "Find out why a simulated world collapses and prove what would have prevented it, with kie_causes, kie_futures and kie_story.",
+  "keywords": [
+    "collapse",
+    "root cause",
+    "why does",
+    "crisis",
+    "failure",
+    "prevent",
+    "counterfactual",
+    "what if",
+    "death spiral"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_causes",
+      "kie_futures",
+      "kie_xray",
+      "kie_story",
+      "kie_chronos"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "collapse",
+        "root cause",
+        "why does",
+        "crisis",
+        "failure",
+        "prevent",
+        "counterfactual",
+        "what if",
+        "death spiral"
+      ],
+      "files": [
+        "**/twin.json"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "find the root cause of the city collapse in year three",
+      "expect_activate": true
+    },
+    {
+      "task": "why does the population crisis happen after the drought",
+      "expect_activate": true
+    },
+    {
+      "task": "add a pause menu button",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {
+    "deterministic-simulation-testing": "^1.0.0"
+  }
+}

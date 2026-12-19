@@ -1,0 +1,7 @@
+.godot/
+.kie/index/
+.kie/metrics/
+.kie/history.jsonl
+.kie/sim/results/
+.kie/tasks/
+.kie/context/

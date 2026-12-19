@@ -1,0 +1,65 @@
+{
+  "name": "granary-vs-famine",
+  "question": "Does the granary institution reduce famine deaths, across drought frequencies?",
+  "hypothesis": {
+    "statement": "With the granary, famine deaths are at least 20% lower than without it.",
+    "metric": "deaths",
+    "direction": "decrease",
+    "control": {
+      "granary": false
+    },
+    "treatment": {
+      "granary": true
+    },
+    "min_relative_effect": 0.2,
+    "alpha": 0.05
+  },
+  "base": {
+    "scene": "res://sim/realm/realm_runner.tscn",
+    "frames": 720,
+    "params": {}
+  },
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "variables": {
+    "drought_chance": [
+      0.003,
+      0.006,
+      0.012
+    ]
+  },
+  "success": [
+    {
+      "metric": "population",
+      "agg": "min",
+      "op": ">",
+      "value": 5000,
+      "arm": "treatment"
+    }
+  ],
+  "failure": [
+    {
+      "metric": "crises",
+      "agg": "mean",
+      "op": ">",
+      "value": 5,
+      "arm": "treatment"
+    }
+  ],
+  "budget": {
+    "max_runs": 120,
+    "max_seconds": 600
+  }
+}

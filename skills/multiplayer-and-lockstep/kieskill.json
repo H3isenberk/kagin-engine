@@ -1,0 +1,72 @@
+{
+  "schema": "kieskill/1",
+  "name": "multiplayer-and-lockstep",
+  "version": "1.0.0",
+  "title": "Multiplayer for simulation games",
+  "description": "Choose and build networking for games with many units: lockstep, server authority, commands, desync detection and reconnecting.",
+  "keywords": [
+    "multiplayer",
+    "network",
+    "lockstep",
+    "desync",
+    "server",
+    "rpc",
+    "netcode",
+    "co-op",
+    "latency",
+    "rollback"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_chronos",
+      "kie_sim_run"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "multiplayer",
+        "network",
+        "lockstep",
+        "desync",
+        "server",
+        "rpc",
+        "netcode",
+        "co-op",
+        "latency",
+        "rollback"
+      ],
+      "files": [
+        "**/net/**",
+        "**/network/**"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "players get a desync in lockstep multiplayer",
+      "expect_activate": true
+    },
+    {
+      "task": "choose netcode for a co-op strategy game",
+      "expect_activate": true
+    },
+    {
+      "task": "draw a new icon for wood",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {
+    "deterministic-simulation-testing": "^1.0.0"
+  }
+}

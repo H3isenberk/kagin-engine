@@ -1,0 +1,12 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+
+config/name="KIE strategy_sim fixture (representative)"
+run/main_scene="res://sim/sim_runner.tscn"
+config/features=PackedStringArray("4.8")
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"

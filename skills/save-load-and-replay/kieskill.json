@@ -1,0 +1,69 @@
+{
+  "schema": "kieskill/1",
+  "name": "save-load-and-replay",
+  "version": "1.0.0",
+  "title": "Saving, loading and replays",
+  "description": "Build reliable saves: complete state, versions and migrations, atomic writes, replays from commands, and tests that catch lost state.",
+  "keywords": [
+    "save",
+    "load",
+    "savegame",
+    "serialization",
+    "migration",
+    "autosave",
+    "replay",
+    "checkpoint",
+    "persistence"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_chronos",
+      "kie_rules_check",
+      "kie_impact"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "save",
+        "load",
+        "savegame",
+        "serialization",
+        "migration",
+        "autosave",
+        "replay",
+        "checkpoint",
+        "persistence"
+      ],
+      "files": [
+        "**/save*",
+        "**/load*"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "add an autosave with versioned savegame files",
+      "expect_activate": true
+    },
+    {
+      "task": "after load the battle continues differently",
+      "expect_activate": true
+    },
+    {
+      "task": "tune the jump height",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

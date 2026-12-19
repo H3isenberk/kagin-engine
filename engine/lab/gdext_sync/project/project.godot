@@ -1,0 +1,13 @@
+; KIE GDExtension sync lab. The extension does the work from main loop callbacks;
+; main.gd only guards against a run that never finishes.
+
+config_version=5
+
+[application]
+
+config/name="KIE GDExtension Sync Lab"
+run/main_scene="res://main.tscn"
+
+[physics]
+
+common/physics_interpolation=false

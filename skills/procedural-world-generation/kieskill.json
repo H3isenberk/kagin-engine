@@ -1,0 +1,70 @@
+{
+  "schema": "kieskill/1",
+  "name": "procedural-world-generation",
+  "version": "1.0.0",
+  "title": "Procedural world generation",
+  "description": "Generate maps, terrain, cities and content from a seed: layered pipelines, validation, stable seeds and fair starts.",
+  "keywords": [
+    "procedural",
+    "generation",
+    "generator",
+    "noise",
+    "terrain",
+    "map generator",
+    "biome",
+    "seed map",
+    "random map",
+    "wave function"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_sim_run",
+      "kie_proof"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "procedural",
+        "generation",
+        "generator",
+        "noise",
+        "terrain",
+        "map generator",
+        "biome",
+        "seed map",
+        "random map",
+        "wave function"
+      ],
+      "files": [
+        "**/generation/**",
+        "**/worldgen/**"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "write a procedural map generator with biomes",
+      "expect_activate": true
+    },
+    {
+      "task": "terrain noise looks repetitive",
+      "expect_activate": true
+    },
+    {
+      "task": "rename the save button",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "kieskill/1",
+  "name": "tactical-combat-systems",
+  "version": "1.0.0",
+  "title": "Tactical combat: cover, sight and fire",
+  "description": "Design tactical combat: cover and defilade, line of sight, suppression, accuracy, morale and orders that resolve the same way every time.",
+  "keywords": [
+    "combat",
+    "cover",
+    "line of sight",
+    "defilade",
+    "suppression",
+    "squad",
+    "weapon",
+    "accuracy",
+    "tactical",
+    "battle",
+    "flanking",
+    "ballistics"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_chronos",
+      "kie_futures",
+      "kie_sim_run"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "combat",
+        "cover",
+        "line of sight",
+        "defilade",
+        "suppression",
+        "squad",
+        "weapon",
+        "accuracy",
+        "tactical",
+        "battle",
+        "flanking",
+        "ballistics"
+      ],
+      "files": [
+        "**/combat/**",
+        "**/tactical/**"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "units behind cover still get hit in tactical battle",
+      "expect_activate": true
+    },
+    {
+      "task": "add suppression to squad combat",
+      "expect_activate": true
+    },
+    {
+      "task": "create the shop inventory screen",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "kieskill/1",
+  "name": "performance-engineering",
+  "version": "1.0.0",
+  "title": "Godot performance engineering",
+  "description": "Find and fix frame-time, memory and tick-time problems in Godot projects with measurements, not guesses.",
+  "keywords": [
+    "performance",
+    "profiling",
+    "fps",
+    "frame time",
+    "slow",
+    "lag",
+    "memory",
+    "optimize",
+    "stutter",
+    "tick_us",
+    "draw calls",
+    "stutters",
+    "stuttering",
+    "slowdown",
+    "hitch",
+    "units on screen"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "godot_perf_monitors",
+      "godot_project_run",
+      "godot_errors",
+      "kie_sim_run"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "performance",
+        "profiling",
+        "fps",
+        "frame time",
+        "slow",
+        "lag",
+        "memory",
+        "optimize",
+        "stutter",
+        "tick_us",
+        "draw calls",
+        "stutters",
+        "stuttering",
+        "slowdown",
+        "hitch",
+        "units on screen"
+      ],
+      "files": []
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "the game stutters when many units are on screen",
+      "expect_activate": true
+    },
+    {
+      "task": "rename the player script",
+      "expect_activate": false
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "kieskill/1",
+  "name": "strategy-ui-and-data-display",
+  "version": "1.0.0",
+  "title": "Interfaces for complex games",
+  "description": "Design readable interfaces for strategy and management games: layers of detail, tooltips that explain numbers, alerts, map overlays and responsive layout.",
+  "keywords": [
+    "ui",
+    "hud",
+    "tooltip",
+    "menu",
+    "panel",
+    "interface",
+    "overlay",
+    "alert",
+    "notification",
+    "screen layout",
+    "dashboard",
+    "theme"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "godot_scene_tree",
+      "godot_screenshot"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "ui",
+        "hud",
+        "tooltip",
+        "menu",
+        "panel",
+        "interface",
+        "overlay",
+        "alert",
+        "notification",
+        "screen layout",
+        "dashboard",
+        "theme"
+      ],
+      "files": [
+        "**/ui/**",
+        "**/hud/**"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "design the hud panel with a tooltip for income",
+      "expect_activate": true
+    },
+    {
+      "task": "too many alerts on the province screen",
+      "expect_activate": true
+    },
+    {
+      "task": "fix the memory leak in the pathfinder",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

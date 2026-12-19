@@ -1,0 +1,75 @@
+{
+  "schema": "kieskill/1",
+  "name": "shaders-vfx-and-atmosphere",
+  "version": "1.0.0",
+  "title": "Shaders, effects and atmosphere",
+  "description": "Write Godot shaders and effects that stay readable and fast: weather, snow, water, fire and smoke, post-processing and their costs.",
+  "keywords": [
+    "shader",
+    "vfx",
+    "particles",
+    "fog",
+    "snow",
+    "rain",
+    "water shader",
+    "post-processing",
+    "glow",
+    "fire",
+    "smoke",
+    "material effect"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "godot_screenshot",
+      "godot_perf_monitors"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "shader",
+        "vfx",
+        "particles",
+        "fog",
+        "snow",
+        "rain",
+        "water shader",
+        "post-processing",
+        "glow",
+        "fire",
+        "smoke",
+        "material effect"
+      ],
+      "files": [
+        "**/*.gdshader",
+        "**/shaders/**",
+        "**/vfx/**"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "write a snow shader that builds up on roofs",
+      "expect_activate": true
+    },
+    {
+      "task": "fire and smoke particles are too expensive",
+      "expect_activate": true
+    },
+    {
+      "task": "change the tax formula",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

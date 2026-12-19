@@ -1,0 +1,70 @@
+{
+  "schema": "kieskill/1",
+  "name": "onboarding-and-accessibility",
+  "version": "1.0.0",
+  "title": "Onboarding and accessibility",
+  "description": "Teach a complex game step by step and make it playable for more people: first hour, hints, difficulty, remapping, readable text and colour safety.",
+  "keywords": [
+    "tutorial",
+    "onboarding",
+    "first hour",
+    "hint",
+    "accessibility",
+    "colorblind",
+    "remap",
+    "subtitle",
+    "difficulty setting",
+    "new player"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_futures",
+      "godot_screenshot"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "tutorial",
+        "onboarding",
+        "first hour",
+        "hint",
+        "accessibility",
+        "colorblind",
+        "remap",
+        "subtitle",
+        "difficulty setting",
+        "new player"
+      ],
+      "files": [
+        "**/tutorial/**",
+        "**/onboarding/**"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "write the tutorial for new players",
+      "expect_activate": true
+    },
+    {
+      "task": "add colorblind and remap options for accessibility",
+      "expect_activate": true
+    },
+    {
+      "task": "optimize the navmesh baking time",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

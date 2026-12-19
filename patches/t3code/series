@@ -1,0 +1,2 @@
+# Ordered patch queue for upstream/t3code. One file name per line, applied top to bottom
+# with `git am` by tools/patches.sh. Empty: KIE currently runs t3code unmodified.

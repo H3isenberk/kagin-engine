@@ -1,0 +1,10 @@
+{
+  "name": "monkey",
+  "scene": "res://game.tscn",
+  "frames": 600,
+  "fixed_fps": 60,
+  "seeds": [1, 2, 3, 4, 5, 6],
+  "determinism": true,
+  "inputs": { "bot": { "actions": ["move_left", "move_right", "move_up", "move_down"], "hold_min": 10, "hold_max": 60, "idle": 0.1 } },
+  "assert": [ { "metric": "max_outside_px", "agg": "max", "op": "<=", "value": 0 } ]
+}

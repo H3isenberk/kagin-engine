@@ -1,0 +1,1999 @@
+{
+  "repository": "t3code",
+  "head": "ad2abec02f05daf741620c0c62fed71e36ad0131",
+  "tasks": 30,
+  "skipped_recent": 30,
+  "budget": 8000,
+  "token_method": "estimated, 4 characters per token",
+  "cost": {
+    "indexed_files": 9624,
+    "first_index_ms": 10639,
+    "median_reindex_ms": 2600,
+    "median_history_ms": 103,
+    "peak_rss_mb": 905
+  },
+  "summary": {
+    "navigation": {
+      "mean_recall": 0.592,
+      "mean_precision": 0.003,
+      "mean_tokens": 3992668,
+      "median_tokens": 2353962,
+      "mean_items": 592,
+      "median_ms": 364
+    },
+    "lexical": {
+      "mean_recall": 0.639,
+      "mean_precision": 0.093,
+      "mean_tokens": 73934,
+      "median_tokens": 73438,
+      "mean_items": 10,
+      "median_ms": 53.5
+    },
+    "symbol": {
+      "mean_recall": 0.606,
+      "mean_precision": 0.09,
+      "mean_tokens": 75746,
+      "median_tokens": 82189,
+      "mean_items": 10,
+      "median_ms": 61.6
+    },
+    "v3": {
+      "mean_recall": 0.606,
+      "mean_recall_content": 0.606,
+      "mean_precision": 0.104,
+      "mean_tokens": 7964,
+      "median_tokens": 7984,
+      "mean_items": 9.2,
+      "median_ms": 73.3,
+      "mean_redundancy": 0.049,
+      "tasks_all_gold_found": 16,
+      "tasks_no_gold_found": 9
+    },
+    "hybrid": {
+      "mean_recall": 0.739,
+      "mean_recall_content": 0.739,
+      "mean_precision": 0.062,
+      "mean_tokens": 7957,
+      "median_tokens": 7972,
+      "mean_items": 16.4,
+      "median_ms": 402.8,
+      "mean_redundancy": 0.039,
+      "tasks_all_gold_found": 20,
+      "tasks_no_gold_found": 5
+    },
+    "adaptive": {
+      "mean_recall": 0.769,
+      "mean_recall_content": 0.722,
+      "mean_precision": 0.022,
+      "mean_tokens": 7867,
+      "median_tokens": 7903,
+      "mean_items": 50.8,
+      "median_ms": 382.5,
+      "mean_redundancy": 0.033,
+      "tasks_all_gold_found": 20,
+      "tasks_no_gold_found": 4
+    }
+  },
+  "rows": [
+    {
+      "commit": "26da37c29f",
+      "task": "fix(shared): preview NuGet nuspec attachments as text ",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 125241,
+          "items": 6,
+          "ms": 315.5
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 38226,
+          "items": 10,
+          "ms": 92
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 38358,
+          "items": 10,
+          "ms": 88.5
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7990,
+          "items": 12,
+          "ms": 105.6,
+          "recall_content": 0,
+          "content_items": 12,
+          "redundancy": 0.026,
+          "confidence": 0.31,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.0625,
+          "tokens": 7954,
+          "items": 16,
+          "ms": 442.8,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.009,
+          "confidence": 0.4,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.02040816326530612,
+          "tokens": 7992,
+          "items": 49,
+          "ms": 342.3,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.012,
+          "confidence": 0.49,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "803b640bf9",
+      "task": "fix(markdown): keep skill and file links clickable with math enabled",
+      "gold": 4,
+      "s": {
+        "navigation": {
+          "recall": 0.75,
+          "precision": 0.0033482142857142855,
+          "tokens": 6122298,
+          "items": 896,
+          "ms": 392.3
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.2,
+          "tokens": 73438,
+          "items": 10,
+          "ms": 57.9
+        },
+        "symbol": {
+          "recall": 0.5,
+          "precision": 0.2,
+          "tokens": 73438,
+          "items": 10,
+          "ms": 45.3
+        },
+        "v3": {
+          "recall": 0.5,
+          "precision": 0.25,
+          "tokens": 7993,
+          "items": 8,
+          "ms": 59.2,
+          "recall_content": 0.5,
+          "content_items": 8,
+          "redundancy": 0.01,
+          "confidence": 0.84,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "precision": 0.1111111111111111,
+          "tokens": 7984,
+          "items": 18,
+          "ms": 402.8,
+          "recall_content": 0.5,
+          "content_items": 18,
+          "redundancy": 0.021,
+          "confidence": 0.84,
+          "missed_ranked": 1
+        },
+        "adaptive": {
+          "recall": 0.75,
+          "precision": 0.06521739130434782,
+          "tokens": 7994,
+          "items": 46,
+          "ms": 323.7,
+          "recall_content": 0.5,
+          "content_items": 12,
+          "redundancy": 0.008,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "41a83f9620",
+      "task": "fix(desktop): wait for active remote update operations before rejecting a stale offer ",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 1061313,
+          "items": 102,
+          "ms": 314.7
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 95405,
+          "items": 10,
+          "ms": 68.4
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 95405,
+          "items": 10,
+          "ms": 71.4
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.14285714285714285,
+          "tokens": 7996,
+          "items": 7,
+          "ms": 86.4,
+          "recall_content": 1,
+          "content_items": 7,
+          "redundancy": 0.052,
+          "confidence": 0.6,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.06666666666666667,
+          "tokens": 7998,
+          "items": 15,
+          "ms": 373.3,
+          "recall_content": 1,
+          "content_items": 15,
+          "redundancy": 0.047,
+          "confidence": 0.72,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.02,
+          "tokens": 7992,
+          "items": 50,
+          "ms": 382.5,
+          "recall_content": 1,
+          "content_items": 10,
+          "redundancy": 0.055,
+          "confidence": 0.72,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "39c9e06365",
+      "task": "fix(antigravity): sync managed runtime state from active.json ",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 1554579,
+          "items": 196,
+          "ms": 340.5
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 92580,
+          "items": 10,
+          "ms": 66
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 92580,
+          "items": 10,
+          "ms": 61.5
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.3333333333333333,
+          "tokens": 7993,
+          "items": 6,
+          "ms": 72.9,
+          "recall_content": 1,
+          "content_items": 6,
+          "redundancy": 0.045,
+          "confidence": 0.58,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.1111111111111111,
+          "tokens": 7929,
+          "items": 18,
+          "ms": 404.9,
+          "recall_content": 1,
+          "content_items": 18,
+          "redundancy": 0.032,
+          "confidence": 0.58,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.0392156862745098,
+          "tokens": 7993,
+          "items": 51,
+          "ms": 438.7,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.032,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "adb7fd8876",
+      "task": "fix(web): preserve microphone disconnect error during empty mic test stop",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.0010482180293501049,
+          "tokens": 7126685,
+          "items": 954,
+          "ms": 398.9
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 15159,
+          "items": 10,
+          "ms": 46.7
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 15159,
+          "items": 10,
+          "ms": 50.3
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 7991,
+          "items": 10,
+          "ms": 56.2,
+          "recall_content": 1,
+          "content_items": 10,
+          "redundancy": 0.083,
+          "confidence": 0.86,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05555555555555555,
+          "tokens": 7972,
+          "items": 18,
+          "ms": 261,
+          "recall_content": 1,
+          "content_items": 18,
+          "redundancy": 0.052,
+          "confidence": 0.73,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.01818181818181818,
+          "tokens": 7638,
+          "items": 55,
+          "ms": 268.4,
+          "recall_content": 1,
+          "content_items": 15,
+          "redundancy": 0.051,
+          "confidence": 0.86,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "b0280eed1d",
+      "task": "fix(mobile-nitro): use restart icon for restart follow-up send action",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.0005192107995846313,
+          "tokens": 11952110,
+          "items": 1926,
+          "ms": 380.8
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 36011,
+          "items": 10,
+          "ms": 38.3
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 36011,
+          "items": 10,
+          "ms": 42
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.1111111111111111,
+          "tokens": 7984,
+          "items": 9,
+          "ms": 47.5,
+          "recall_content": 1,
+          "content_items": 9,
+          "redundancy": 0.067,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.058823529411764705,
+          "tokens": 7922,
+          "items": 17,
+          "ms": 211.7,
+          "recall_content": 1,
+          "content_items": 17,
+          "redundancy": 0.07,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.019230769230769232,
+          "tokens": 7667,
+          "items": 52,
+          "ms": 216.3,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.054,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "3e818cf28b",
+      "task": "fix(mobile): unwrap dev, preview, and nitro QR pairing deep-link schemes",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.003629764065335753,
+          "tokens": 3578427,
+          "items": 551,
+          "ms": 348.9
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 24555,
+          "items": 10,
+          "ms": 45.2
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 24555,
+          "items": 10,
+          "ms": 47.8
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 7980,
+          "items": 10,
+          "ms": 50.9,
+          "recall_content": 1,
+          "content_items": 10,
+          "redundancy": 0.09,
+          "confidence": 0.77,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.10526315789473684,
+          "tokens": 7976,
+          "items": 19,
+          "ms": 174.3,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.076,
+          "confidence": 0.77,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.03773584905660377,
+          "tokens": 7779,
+          "items": 53,
+          "ms": 171.1,
+          "recall_content": 0.5,
+          "content_items": 13,
+          "redundancy": 0.028,
+          "confidence": 0.77,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "71a355dc9b",
+      "task": "fix(desktop): reset explicit separator tracking before destructive menu items",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.001388888888888889,
+          "tokens": 5321875,
+          "items": 720,
+          "ms": 364.5
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 41653,
+          "items": 10,
+          "ms": 40.2
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 36428,
+          "items": 10,
+          "ms": 46
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.09090909090909091,
+          "tokens": 7932,
+          "items": 11,
+          "ms": 54.7,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.055,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05263157894736842,
+          "tokens": 7922,
+          "items": 19,
+          "ms": 388,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.027,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.018867924528301886,
+          "tokens": 7811,
+          "items": 53,
+          "ms": 384.3,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.025,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "8180cb1979",
+      "task": "fix(web): surface error feedback when dropping unready cloud images",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.005952380952380952,
+          "tokens": 3590403,
+          "items": 336,
+          "ms": 304.4
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 117837,
+          "items": 10,
+          "ms": 40.6
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 117837,
+          "items": 10,
+          "ms": 42
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.18181818181818182,
+          "tokens": 7975,
+          "items": 11,
+          "ms": 48.9,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.048,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.125,
+          "tokens": 7895,
+          "items": 16,
+          "ms": 319.5,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.046,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.04,
+          "tokens": 7729,
+          "items": 50,
+          "ms": 329,
+          "recall_content": 1,
+          "content_items": 10,
+          "redundancy": 0.034,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "4e699b659a",
+      "task": "fix(web): skip type-to-focus composer redirect when preview has focus",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.0005037783375314861,
+          "tokens": 12373110,
+          "items": 1985,
+          "ms": 392.9
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 86951,
+          "items": 10,
+          "ms": 39
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 86951,
+          "items": 10,
+          "ms": 39.3
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7992,
+          "items": 10,
+          "ms": 55.3,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.073,
+          "confidence": 0.85,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.0625,
+          "tokens": 7994,
+          "items": 16,
+          "ms": 364.1,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.034,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.02,
+          "tokens": 7992,
+          "items": 50,
+          "ms": 351.7,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.029,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "3f9d184b1e",
+      "task": "fix(web): toggle file checkbox on filename click in Commit edit mode",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.0009216589861751152,
+          "tokens": 6955074,
+          "items": 1085,
+          "ms": 365.9
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 101328,
+          "items": 10,
+          "ms": 49.4
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 96921,
+          "items": 10,
+          "ms": 52.5
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7993,
+          "items": 9,
+          "ms": 73.2,
+          "recall_content": 0,
+          "content_items": 9,
+          "redundancy": 0.048,
+          "confidence": 0.83,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.0625,
+          "tokens": 7990,
+          "items": 16,
+          "ms": 446.5,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.085,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.019230769230769232,
+          "tokens": 7918,
+          "items": 52,
+          "ms": 459.5,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.05,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "3c47d2ef4e",
+      "task": "fix(web): make Escape step back in CommandPalette submenus",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.0030959752321981426,
+          "tokens": 1891143,
+          "items": 323,
+          "ms": 376.5
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 54665,
+          "items": 10,
+          "ms": 45
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 54665,
+          "items": 10,
+          "ms": 52.1
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.09090909090909091,
+          "tokens": 7992,
+          "items": 11,
+          "ms": 64.5,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.051,
+          "confidence": 0.75,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.058823529411764705,
+          "tokens": 7890,
+          "items": 17,
+          "ms": 330.1,
+          "recall_content": 1,
+          "content_items": 17,
+          "redundancy": 0.057,
+          "confidence": 0.75,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.019230769230769232,
+          "tokens": 7813,
+          "items": 52,
+          "ms": 299.1,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.044,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "8ffcbbac6a",
+      "task": "fix(web): route pasted images and files when composer is blurred ",
+      "gold": 3,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 470519,
+          "items": 34,
+          "ms": 1161.6
+        },
+        "lexical": {
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "tokens": 117899,
+          "items": 10,
+          "ms": 69
+        },
+        "symbol": {
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "tokens": 117899,
+          "items": 10,
+          "ms": 75.1
+        },
+        "v3": {
+          "recall": 0.3333333333333333,
+          "precision": 0.1111111111111111,
+          "tokens": 7993,
+          "items": 9,
+          "ms": 89.5,
+          "recall_content": 0.3333333333333333,
+          "content_items": 9,
+          "redundancy": 0.033,
+          "confidence": 0.48,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.3333333333333333,
+          "precision": 0.07142857142857142,
+          "tokens": 7995,
+          "items": 14,
+          "ms": 457.2,
+          "recall_content": 0.3333333333333333,
+          "content_items": 14,
+          "redundancy": 0.031,
+          "confidence": 0.63,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0.3333333333333333,
+          "precision": 0.02040816326530612,
+          "tokens": 7995,
+          "items": 49,
+          "ms": 459.8,
+          "recall_content": 0.3333333333333333,
+          "content_items": 10,
+          "redundancy": 0.019,
+          "confidence": 0.73,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "7d32ecfdeb",
+      "task": "fix(server): apply Claude compactions when the queue entry omits the command text ",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 1319786,
+          "items": 105,
+          "ms": 347.1
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 52214,
+          "items": 10,
+          "ms": 69.5
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 106960,
+          "items": 10,
+          "ms": 75.5
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7980,
+          "items": 13,
+          "ms": 85.9,
+          "recall_content": 0,
+          "content_items": 13,
+          "redundancy": 0.117,
+          "confidence": 0.66,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.058823529411764705,
+          "tokens": 7931,
+          "items": 17,
+          "ms": 417.6,
+          "recall_content": 1,
+          "content_items": 17,
+          "redundancy": 0.088,
+          "confidence": 0.66,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.02040816326530612,
+          "tokens": 7995,
+          "items": 49,
+          "ms": 417,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.116,
+          "confidence": 0.72,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "727ae1b7be",
+      "task": "fix(web): restore mixed line endings when undoing a file edit ",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.0048543689320388345,
+          "tokens": 2081992,
+          "items": 206,
+          "ms": 330.4
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 82189,
+          "items": 10,
+          "ms": 81.5
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 82189,
+          "items": 10,
+          "ms": 70.9
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.1111111111111111,
+          "tokens": 7951,
+          "items": 9,
+          "ms": 84.2,
+          "recall_content": 1,
+          "content_items": 9,
+          "redundancy": 0.032,
+          "confidence": 0.62,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.06666666666666667,
+          "tokens": 7993,
+          "items": 15,
+          "ms": 441.3,
+          "recall_content": 1,
+          "content_items": 15,
+          "redundancy": 0.016,
+          "confidence": 0.76,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.02,
+          "tokens": 7903,
+          "items": 50,
+          "ms": 413.1,
+          "recall_content": 1,
+          "content_items": 10,
+          "redundancy": 0.022,
+          "confidence": 0.76,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "07d005265e",
+      "task": "fix(web): show recent searches inline in the sidebar",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.0025,
+          "tokens": 5618201,
+          "items": 800,
+          "ms": 348.7
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 69578,
+          "items": 10,
+          "ms": 36.8
+        },
+        "symbol": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 69578,
+          "items": 10,
+          "ms": 39.5
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.25,
+          "tokens": 7961,
+          "items": 8,
+          "ms": 49.4,
+          "recall_content": 1,
+          "content_items": 8,
+          "redundancy": 0.005,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.125,
+          "tokens": 7960,
+          "items": 16,
+          "ms": 337.7,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.024,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.03773584905660377,
+          "tokens": 7731,
+          "items": 53,
+          "ms": 341.1,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.022,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "741f0bc08f",
+      "task": "fix(desktop): report truncated SnapShot accessibility roles and actions ",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.007352941176470588,
+          "tokens": 989661,
+          "items": 136,
+          "ms": 327.1
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 39885,
+          "items": 10,
+          "ms": 65.7
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 39885,
+          "items": 10,
+          "ms": 73.8
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.1111111111111111,
+          "tokens": 7929,
+          "items": 9,
+          "ms": 80.4,
+          "recall_content": 1,
+          "content_items": 9,
+          "redundancy": 0.053,
+          "confidence": 0.52,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05555555555555555,
+          "tokens": 7977,
+          "items": 18,
+          "ms": 276.8,
+          "recall_content": 1,
+          "content_items": 18,
+          "redundancy": 0.041,
+          "confidence": 0.57,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.018518518518518517,
+          "tokens": 7625,
+          "items": 54,
+          "ms": 280.6,
+          "recall_content": 1,
+          "content_items": 14,
+          "redundancy": 0.032,
+          "confidence": 0.57,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "6bb16fedfd",
+      "task": "fix(server): PR edits no longer wait for background sync reads of the same PR",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.00023952095808383233,
+          "tokens": 18148833,
+          "items": 4175,
+          "ms": 408.8
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 55527,
+          "items": 10,
+          "ms": 40.7
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 55527,
+          "items": 10,
+          "ms": 45.6
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7901,
+          "items": 8,
+          "ms": 64.3,
+          "recall_content": 0,
+          "content_items": 8,
+          "redundancy": 0.04,
+          "confidence": 0.7,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7960,
+          "items": 14,
+          "ms": 546.9,
+          "recall_content": 0,
+          "content_items": 14,
+          "redundancy": 0.024,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7671,
+          "items": 51,
+          "ms": 544.2,
+          "recall_content": 0,
+          "content_items": 11,
+          "redundancy": 0.014,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "01d71a1fde",
+      "task": "fix(desktop): respect a held shortcut key repeating after the window regains focus ",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 594856,
+          "items": 51,
+          "ms": 364
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 89639,
+          "items": 10,
+          "ms": 63.9
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 89639,
+          "items": 10,
+          "ms": 73.9
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.1111111111111111,
+          "tokens": 7973,
+          "items": 9,
+          "ms": 88.4,
+          "recall_content": 1,
+          "content_items": 9,
+          "redundancy": 0.046,
+          "confidence": 0.53,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7945,
+          "items": 16,
+          "ms": 407.2,
+          "recall_content": 0,
+          "content_items": 16,
+          "redundancy": 0.013,
+          "confidence": 0.71,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7997,
+          "items": 48,
+          "ms": 399,
+          "recall_content": 0,
+          "content_items": 11,
+          "redundancy": 0.009,
+          "confidence": 0.71,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "2d59394e6d",
+      "task": "fix(server): switching back to a provider after another one compacted no longer resumes it",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 0.5,
+          "precision": 0.0026041666666666665,
+          "tokens": 4674699,
+          "items": 384,
+          "ms": 405.7
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 135146,
+          "items": 10,
+          "ms": 47.2
+        },
+        "symbol": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 143638,
+          "items": 10,
+          "ms": 51.5
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7984,
+          "items": 8,
+          "ms": 67.5,
+          "recall_content": 0,
+          "content_items": 8,
+          "redundancy": 0.045,
+          "confidence": 0.73,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7891,
+          "items": 15,
+          "ms": 506.2,
+          "recall_content": 0,
+          "content_items": 15,
+          "redundancy": 0.054,
+          "confidence": 0.83,
+          "missed_ranked": 1
+        },
+        "adaptive": {
+          "recall": 0.5,
+          "precision": 0.0196078431372549,
+          "tokens": 7840,
+          "items": 51,
+          "ms": 573.8,
+          "recall_content": 0,
+          "content_items": 11,
+          "redundancy": 0.042,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "62fe94687a",
+      "task": "fix(desktop): keep the Windows capture helper stopped after disabling SnapShot ",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 975952,
+          "items": 97,
+          "ms": 391.7
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 41639,
+          "items": 10,
+          "ms": 70.8
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 41639,
+          "items": 10,
+          "ms": 76.4
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 7988,
+          "items": 10,
+          "ms": 80.3,
+          "recall_content": 1,
+          "content_items": 10,
+          "redundancy": 0.068,
+          "confidence": 0.46,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05263157894736842,
+          "tokens": 7985,
+          "items": 19,
+          "ms": 274.3,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.061,
+          "confidence": 0.57,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.018867924528301886,
+          "tokens": 7889,
+          "items": 53,
+          "ms": 273.5,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.052,
+          "confidence": 0.72,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "9d2b91c7a7",
+      "task": "fix(test): ThreadHandoff stopped-subagent test no longer flakes when Stop sees the child's",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 1032265,
+          "items": 97,
+          "ms": 458.4
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 162359,
+          "items": 10,
+          "ms": 72.3
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 160414,
+          "items": 10,
+          "ms": 74.6
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7975,
+          "items": 10,
+          "ms": 89.4,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.031,
+          "confidence": 0.81,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7972,
+          "items": 15,
+          "ms": 601.8,
+          "recall_content": 0,
+          "content_items": 15,
+          "redundancy": 0.038,
+          "confidence": 0.81,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7990,
+          "items": 47,
+          "ms": 607.5,
+          "recall_content": 0,
+          "content_items": 9,
+          "redundancy": 0.041,
+          "confidence": 0.81,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "24fd619817",
+      "task": "fix(server): delegate_task worktree children of Git-root projects keep nested repositories",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.001838235294117647,
+          "tokens": 5520222,
+          "items": 544,
+          "ms": 350.7
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 115575,
+          "items": 10,
+          "ms": 53.5
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 115575,
+          "items": 10,
+          "ms": 62.4
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7834,
+          "items": 7,
+          "ms": 83.8,
+          "recall_content": 0,
+          "content_items": 7,
+          "redundancy": 0.027,
+          "confidence": 0.61,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.07692307692307693,
+          "tokens": 7927,
+          "items": 13,
+          "ms": 553.8,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.01,
+          "confidence": 0.68,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.02040816326530612,
+          "tokens": 7828,
+          "items": 49,
+          "ms": 543.6,
+          "recall_content": 1,
+          "content_items": 9,
+          "redundancy": 0.016,
+          "confidence": 0.68,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "d9d0938464",
+      "task": "fix(desktop): time quit confirmation with a monotonic clock ",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 883097,
+          "items": 111,
+          "ms": 342
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 41324,
+          "items": 10,
+          "ms": 50
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 41324,
+          "items": 10,
+          "ms": 61.6
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.125,
+          "tokens": 7853,
+          "items": 8,
+          "ms": 73.3,
+          "recall_content": 1,
+          "content_items": 8,
+          "redundancy": 0.095,
+          "confidence": 0.62,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05,
+          "tokens": 7938,
+          "items": 20,
+          "ms": 327.8,
+          "recall_content": 1,
+          "content_items": 20,
+          "redundancy": 0.036,
+          "confidence": 0.62,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.018518518518518517,
+          "tokens": 7826,
+          "items": 54,
+          "ms": 304.2,
+          "recall_content": 1,
+          "content_items": 14,
+          "redundancy": 0.033,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "51c0606f6a",
+      "task": "fix(mobile-nitro): clear stale viewed marks when PR files change",
+      "gold": 6,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.006042296072507553,
+          "tokens": 6890967,
+          "items": 993,
+          "ms": 393.1
+        },
+        "lexical": {
+          "recall": 0.3333333333333333,
+          "precision": 0.2,
+          "tokens": 34105,
+          "items": 10,
+          "ms": 38.8
+        },
+        "symbol": {
+          "recall": 0.3333333333333333,
+          "precision": 0.2,
+          "tokens": 34105,
+          "items": 10,
+          "ms": 46.2
+        },
+        "v3": {
+          "recall": 0.3333333333333333,
+          "precision": 0.18181818181818182,
+          "tokens": 7996,
+          "items": 11,
+          "ms": 58,
+          "recall_content": 0.3333333333333333,
+          "content_items": 11,
+          "redundancy": 0.068,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.3333333333333333,
+          "precision": 0.10526315789473684,
+          "tokens": 7985,
+          "items": 19,
+          "ms": 193.1,
+          "recall_content": 0.3333333333333333,
+          "content_items": 19,
+          "redundancy": 0.052,
+          "confidence": 0.83,
+          "missed_ranked": 1
+        },
+        "adaptive": {
+          "recall": 0.5,
+          "precision": 0.05555555555555555,
+          "tokens": 7651,
+          "items": 54,
+          "ms": 198.7,
+          "recall_content": 0.3333333333333333,
+          "content_items": 14,
+          "redundancy": 0.045,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "18468af444",
+      "task": "fix(client-runtime): hide PR media in a comment that opens after prose ",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.007874015748031496,
+          "tokens": 2353962,
+          "items": 254,
+          "ms": 368.3
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 55978,
+          "items": 10,
+          "ms": 49.8
+        },
+        "symbol": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 55033,
+          "items": 10,
+          "ms": 66.5
+        },
+        "v3": {
+          "recall": 0.5,
+          "precision": 0.14285714285714285,
+          "tokens": 7990,
+          "items": 7,
+          "ms": 75,
+          "recall_content": 0.5,
+          "content_items": 7,
+          "redundancy": 0.022,
+          "confidence": 0.74,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "precision": 0.07692307692307693,
+          "tokens": 7985,
+          "items": 13,
+          "ms": 332.2,
+          "recall_content": 0.5,
+          "content_items": 13,
+          "redundancy": 0.019,
+          "confidence": 0.74,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0.5,
+          "precision": 0.02,
+          "tokens": 7976,
+          "items": 50,
+          "ms": 338.1,
+          "recall_content": 0.5,
+          "content_items": 10,
+          "redundancy": 0.016,
+          "confidence": 0.74,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "74a14be5c0",
+      "task": "fix(server): keep matrix entries separate in Word and PowerPoint attachments ",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 0.5,
+          "precision": 0.020833333333333332,
+          "tokens": 572223,
+          "items": 48,
+          "ms": 323.2
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 97592,
+          "items": 10,
+          "ms": 69.4
+        },
+        "symbol": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 99570,
+          "items": 10,
+          "ms": 76.5
+        },
+        "v3": {
+          "recall": 0.5,
+          "precision": 0.1,
+          "tokens": 7831,
+          "items": 10,
+          "ms": 88.1,
+          "recall_content": 0.5,
+          "content_items": 10,
+          "redundancy": 0.025,
+          "confidence": 0.56,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "precision": 0.058823529411764705,
+          "tokens": 7998,
+          "items": 17,
+          "ms": 458.7,
+          "recall_content": 0.5,
+          "content_items": 17,
+          "redundancy": 0.017,
+          "confidence": 0.56,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0.5,
+          "precision": 0.018867924528301886,
+          "tokens": 7858,
+          "items": 53,
+          "ms": 479.2,
+          "recall_content": 0.5,
+          "content_items": 13,
+          "redundancy": 0.01,
+          "confidence": 0.62,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "e69b4cb9d1",
+      "task": "fix(web): encode a single non-BMP terminal key as UTF-8 ",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 673259,
+          "items": 92,
+          "ms": 324.4
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 100767,
+          "items": 10,
+          "ms": 64.7
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 93724,
+          "items": 10,
+          "ms": 68.9
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.125,
+          "tokens": 7999,
+          "items": 8,
+          "ms": 82.1,
+          "recall_content": 1,
+          "content_items": 8,
+          "redundancy": 0.024,
+          "confidence": 0.61,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.07142857142857142,
+          "tokens": 7892,
+          "items": 14,
+          "ms": 499.1,
+          "recall_content": 1,
+          "content_items": 14,
+          "redundancy": 0.06,
+          "confidence": 0.72,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.02040816326530612,
+          "tokens": 7971,
+          "items": 49,
+          "ms": 499,
+          "recall_content": 1,
+          "content_items": 9,
+          "redundancy": 0.017,
+          "confidence": 0.72,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "6735943819",
+      "task": "fix(mobile): image previews name remote files after their last encoded slash ",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 1552907,
+          "items": 196,
+          "ms": 342
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 57573,
+          "items": 10,
+          "ms": 66.8
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 57573,
+          "items": 10,
+          "ms": 77.3
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7996,
+          "items": 11,
+          "ms": 87.1,
+          "recall_content": 0,
+          "content_items": 11,
+          "redundancy": 0.071,
+          "confidence": 0.6,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7990,
+          "items": 15,
+          "ms": 294.7,
+          "recall_content": 0,
+          "content_items": 15,
+          "redundancy": 0.014,
+          "confidence": 0.78,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7957,
+          "items": 50,
+          "ms": 294.4,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.021,
+          "confidence": 0.78,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "58a7ebf899",
+      "task": "fix(antigravity): subagent woken by the root after going idle keeps the tree at work",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.0028089887640449437,
+          "tokens": 3774370,
+          "items": 356,
+          "ms": 346.9
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 91225,
+          "items": 10,
+          "ms": 39.3
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 99795,
+          "items": 10,
+          "ms": 39.4
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.14285714285714285,
+          "tokens": 7961,
+          "items": 7,
+          "ms": 53.7,
+          "recall_content": 1,
+          "content_items": 7,
+          "redundancy": 0.034,
+          "confidence": 0.74,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.0625,
+          "tokens": 7947,
+          "items": 16,
+          "ms": 519.3,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.02,
+          "confidence": 0.74,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.020833333333333332,
+          "tokens": 8000,
+          "items": 48,
+          "ms": 498.4,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.026,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    }
+  ]
+}

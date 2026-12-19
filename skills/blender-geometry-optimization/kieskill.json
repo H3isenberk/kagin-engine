@@ -1,0 +1,85 @@
+{
+  "schema": "kieskill/1",
+  "name": "blender-geometry-optimization",
+  "version": "1.0.0",
+  "title": "Geometry optimization, LODs and collision",
+  "description": "Find and fix mesh problems, cut triangles, generate LODs and collision shapes for Godot from Blender assets, measured with blender_* tools.",
+  "keywords": [
+    "non-manifold",
+    "manifold",
+    "topology",
+    "decimate",
+    "lod",
+    "lods",
+    "collision",
+    "convex",
+    "hull",
+    "lowpoly",
+    "normals",
+    "geometry",
+    "mesh",
+    "triangles"
+  ],
+  "engine": {
+    "godot": ">=4.3",
+    "blender": ">=4.2"
+  },
+  "permissions": {
+    "tools": [
+      "blender_geometry_analyze",
+      "blender_lod_preview",
+      "blender_collision_preview",
+      "asset_add",
+      "asset_build",
+      "asset_status",
+      "gltf_validate",
+      "godot_import_status"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "non-manifold",
+        "manifold",
+        "topology",
+        "decimate",
+        "lod",
+        "lods",
+        "collision",
+        "convex",
+        "hull",
+        "lowpoly",
+        "normals",
+        "geometry",
+        "mesh",
+        "triangles"
+      ],
+      "files": [
+        "**/*.blend"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "generate lods for the truck model",
+      "expect_activate": true
+    },
+    {
+      "task": "the barrel needs a convex collision shape",
+      "expect_activate": true
+    },
+    {
+      "task": "translate the main menu into german",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {
+    "blender-asset-pipeline": ">=1.0.0"
+  }
+}

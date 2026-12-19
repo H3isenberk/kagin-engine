@@ -1,0 +1,70 @@
+{
+  "schema": "kieskill/1",
+  "name": "gltf-interoperability",
+  "version": "1.0.0",
+  "title": "glTF interoperability between Blender and Godot",
+  "description": "Understand and check what a glTF file contains and how Godot imports it: validation, node naming and import hints, scale and axes, extensions, animations, and import status.",
+  "keywords": [
+    "gltf",
+    "glb",
+    "reimport",
+    "colonly",
+    "khr",
+    "y-up",
+    "interoperability"
+  ],
+  "engine": {
+    "godot": ">=4.3",
+    "blender": ">=4.2"
+  },
+  "permissions": {
+    "tools": [
+      "gltf_validate",
+      "godot_import_status",
+      "blender_export_gltf",
+      "asset_report",
+      "godot_resource_info",
+      "godot_errors"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "gltf",
+        "glb",
+        "reimport",
+        "colonly",
+        "khr",
+        "y-up",
+        "interoperability"
+      ],
+      "files": [
+        "**/*.glb",
+        "**/*.gltf"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "validate the exported glb before importing",
+      "expect_activate": true
+    },
+    {
+      "task": "godot did not reimport the gltf",
+      "expect_activate": true
+    },
+    {
+      "task": "write unit tests for the pathfinding",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {
+    "blender-asset-pipeline": ">=1.0.0"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "realm-scale",
+  "scene": "res://sim/realm/realm_runner.tscn",
+  "frames": 120,
+  "seeds": [1],
+  "params": { "provinces": [16, 128, 1024] },
+  "determinism": false,
+  "timeout_s": 300
+}

@@ -1,0 +1,77 @@
+{
+  "schema": "kieskill/1",
+  "name": "economy-and-production-chains",
+  "version": "1.0.0",
+  "title": "Economies and production chains",
+  "description": "Design and debug resource economies: production chains, prices, trade, sinks and sources, shortages and inflation.",
+  "keywords": [
+    "economy",
+    "production chain",
+    "supply",
+    "demand",
+    "market",
+    "price",
+    "trade",
+    "inflation",
+    "resource",
+    "factory",
+    "goods",
+    "recipe"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_xray",
+      "kie_balance",
+      "kie_futures",
+      "kie_proof"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "economy",
+        "production chain",
+        "supply",
+        "demand",
+        "market",
+        "price",
+        "trade",
+        "inflation",
+        "resource",
+        "factory",
+        "goods",
+        "recipe"
+      ],
+      "files": [
+        "**/economy*",
+        "**/market*",
+        "**/production*"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "design the production chain for steel and tools",
+      "expect_activate": true
+    },
+    {
+      "task": "prices cause inflation in the market",
+      "expect_activate": true
+    },
+    {
+      "task": "rotate the camera with the mouse",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

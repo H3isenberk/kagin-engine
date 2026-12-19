@@ -1,0 +1,82 @@
+{
+  "schema": "kieskill/1",
+  "name": "blender-procedural-assets",
+  "version": "1.0.0",
+  "title": "Procedural asset factory",
+  "description": "Generate seeded, reproducible props, buildings, roads and vehicles with KIE's procedural factory and compile them with the Asset Compiler.",
+  "keywords": [
+    "procedural",
+    "procgen",
+    "blockout",
+    "greybox",
+    "kitbash",
+    "containers",
+    "fence",
+    "lamp",
+    "bollard",
+    "pallet",
+    "barrel",
+    "crate"
+  ],
+  "engine": {
+    "godot": ">=4.3",
+    "blender": ">=4.2"
+  },
+  "permissions": {
+    "tools": [
+      "blender_procgen",
+      "asset_add",
+      "asset_build",
+      "asset_status",
+      "godot_import_status"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "procedural",
+        "procgen",
+        "blockout",
+        "greybox",
+        "kitbash",
+        "containers",
+        "fence",
+        "lamp",
+        "bollard",
+        "pallet",
+        "barrel",
+        "crate"
+      ],
+      "files": [
+        "**/*.blend"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "generate a modular building blockout for the city level",
+      "expect_activate": true
+    },
+    {
+      "task": "make some shipping containers for the port",
+      "expect_activate": true
+    },
+    {
+      "task": "tune the AI aggression parameter",
+      "expect_activate": false
+    },
+    {
+      "task": "the building production chain is broken",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {
+    "blender-asset-pipeline": ">=1.0.0"
+  }
+}

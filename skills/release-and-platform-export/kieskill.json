@@ -1,0 +1,68 @@
+{
+  "schema": "kieskill/1",
+  "name": "release-and-platform-export",
+  "version": "1.0.0",
+  "title": "Release and platform export",
+  "description": "Export, sign, test and ship a Godot game: presets, macOS signing, Windows and Linux builds, versioning, crash reports and store checks.",
+  "keywords": [
+    "export",
+    "release",
+    "build preset",
+    "notarize",
+    "codesign",
+    "steam",
+    "installer",
+    "ship",
+    "distribution",
+    "packaging"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_health"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "export",
+        "release",
+        "build preset",
+        "notarize",
+        "codesign",
+        "steam",
+        "installer",
+        "ship",
+        "distribution",
+        "packaging"
+      ],
+      "files": [
+        "**/export_presets.cfg"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "export the release build for steam",
+      "expect_activate": true
+    },
+    {
+      "task": "macos notarize fails for the packaged game",
+      "expect_activate": true
+    },
+    {
+      "task": "balance the archer damage",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

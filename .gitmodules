@@ -1,0 +1,9 @@
+[submodule "godot"]
+	path = upstream/godot
+	url = https://github.com/godotengine/godot.git
+	shallow = true
+	branch = 4.8
+[submodule "t3code"]
+	path = upstream/t3code
+	url = https://github.com/pingdotgg/t3code.git
+	shallow = true

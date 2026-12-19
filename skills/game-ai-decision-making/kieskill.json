@@ -1,0 +1,71 @@
+{
+  "schema": "kieskill/1",
+  "name": "game-ai-decision-making",
+  "version": "1.0.0",
+  "title": "Game AI: decisions that explain themselves",
+  "description": "Choose and build AI for opponents and agents: state machines, behaviour trees, utility scoring and planning, with fair knowledge and debuggable reasons.",
+  "keywords": [
+    "ai",
+    "opponent",
+    "behavior tree",
+    "behaviour tree",
+    "utility ai",
+    "state machine",
+    "planner",
+    "goap",
+    "npc",
+    "enemy",
+    "decision"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_players",
+      "kie_sim_run"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "ai",
+        "opponent",
+        "behavior tree",
+        "behaviour tree",
+        "utility ai",
+        "state machine",
+        "planner",
+        "goap",
+        "npc",
+        "enemy",
+        "decision"
+      ],
+      "files": [
+        "**/ai/**"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "build utility ai for the rival faction",
+      "expect_activate": true
+    },
+    {
+      "task": "the enemy behavior tree flickers between states",
+      "expect_activate": true
+    },
+    {
+      "task": "bake ambient occlusion for the bridge",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,59 @@
+{
+  "genesis": 1,
+  "name": "food-economy",
+  "version": "1.0.0",
+  "description": "A farming region feeds a city over a road with limited capacity. Droughts cut harvests, shortages cause deaths and unrest, taxes fund granaries and food relief.",
+  "stocks": {
+    "grain_farms": { "init": 400, "unit": "t", "doc": "grain stored in the farm region" },
+    "grain_city": { "init": 300, "unit": "t", "doc": "grain stored in the city" },
+    "population": { "init": 1000, "unit": "people" },
+    "treasury": { "init": 300, "unit": "gold" }
+  },
+  "vars": {
+    "unrest": { "init": 0.1, "min": 0, "max": 1 },
+    "hunger": { "init": 0, "min": 0, "doc": "city food shortfall this tick" },
+    "granaries": { "init": 0, "min": 0, "max": 3, "integer": true },
+    "tax_rate": { "init": 0.2, "min": 0, "max": 0.6 }
+  },
+  "params": {
+    "yield_per_worker": { "default": 1.9, "min": 0.5, "max": 3, "doc": "grain per farm worker per tick" },
+    "drought_chance": { "default": 0.02, "min": 0, "max": 0.3 },
+    "transport_capacity": { "default": 600, "min": 0, "max": 2000, "doc": "grain moved to the city per tick" },
+    "birth_rate": { "default": 0.002, "min": 0, "max": 0.02 },
+    "spoilage": { "default": 0.01, "min": 0, "max": 0.1 }
+  },
+  "derived": {
+    "drought": "rand() < drought_chance",
+    "harvest": "population * 0.6 * yield_per_worker * (drought ? 0.35 : 1)",
+    "city_need": "population * 0.4"
+  },
+  "mechanics": [
+    { "id": "harvest", "doc": "Farm workers (60% of the people) grow grain.", "transfers": [{ "from": "@nature", "to": "grain_farms", "amount": "harvest" }] },
+    { "id": "farmers_eat", "after": ["harvest"], "transfers": [{ "from": "grain_farms", "to": "@eaten", "amount": "population * 0.6" }] },
+    { "id": "transport", "doc": "Carts move surplus grain to the city, limited by road capacity.", "after": ["farmers_eat"], "transfers": [{ "from": "grain_farms", "to": "grain_city", "amount": "min(grain_farms, transport_capacity)" }] },
+    { "id": "city_eats", "after": ["transport"], "transfers": [{ "from": "grain_city", "to": "@eaten", "amount": "city_need" }], "effects": [{ "var": "hunger", "value": "max(0, city_need - grain_city)" }] },
+    { "id": "starvation", "after": ["city_eats"], "when": "hunger > 0", "transfers": [{ "from": "population", "to": "@deaths", "amount": "hunger * 0.05" }], "effects": [{ "var": "unrest", "value": "unrest + 0.04" }] },
+    { "id": "births", "after": ["city_eats"], "when": "hunger == 0", "transfers": [{ "from": "@births", "to": "population", "amount": "population * birth_rate" }] },
+    { "id": "spoilage", "after": ["city_eats"], "transfers": [{ "from": "grain_city", "to": "@spoiled", "amount": "grain_city * spoilage * (1 - granaries * 0.3)" }, { "from": "grain_farms", "to": "@spoiled", "amount": "grain_farms * spoilage * 2" }] },
+    { "id": "taxes", "transfers": [{ "from": "@economy", "to": "treasury", "amount": "population * tax_rate * 0.05" }], "effects": [{ "var": "unrest", "value": "unrest + tax_rate * 0.03 - 0.008" }] },
+    { "id": "riot", "after": ["taxes", "starvation"], "when": "unrest > 0.8", "transfers": [{ "from": "treasury", "to": "@looters", "amount": "treasury * 0.25" }], "effects": [{ "var": "unrest", "value": "0.5" }] },
+    { "id": "build_granary", "action": true, "doc": "Spend 200 gold on a granary: less spoilage.", "when": "treasury >= 200 && granaries < 3", "transfers": [{ "from": "treasury", "to": "@builders", "amount": "200" }], "effects": [{ "var": "granaries", "value": "granaries + 1" }] },
+    { "id": "raise_tax", "action": true, "when": "tax_rate < 0.6", "effects": [{ "var": "tax_rate", "value": "tax_rate + 0.1" }] },
+    { "id": "lower_tax", "action": true, "when": "tax_rate > 0", "effects": [{ "var": "tax_rate", "value": "tax_rate - 0.1" }] },
+    { "id": "food_relief", "action": true, "doc": "Buy 100 t of grain from merchants for 60 gold.", "when": "treasury >= 60", "transfers": [{ "from": "treasury", "to": "@merchants", "amount": "60" }, { "from": "@merchants", "to": "grain_city", "amount": "100" }] }
+  ],
+  "invariants": [
+    { "id": "unrest_in_range", "expr": "unrest >= 0 && unrest <= 1" },
+    { "id": "population_alive", "expr": "population > 0" }
+  ],
+  "goals": {
+    "prosperity": "treasury >= 1000 && population >= 1050",
+    "collapse": { "expr": "population < 500", "kind": "fail" }
+  },
+  "scenarios": [
+    { "name": "baseline", "ticks": 240, "expect": ["population >= 1000", "hunger == 0"] },
+    { "name": "drought-years", "params": { "drought_chance": 0.3 }, "ticks": 240, "expect": ["population < 1000"] },
+    { "name": "narrow-road", "params": { "transport_capacity": 300 }, "ticks": 120, "expect": ["unrest > 0.5"] },
+    { "name": "granaries", "ticks": 120, "actions": [{ "tick": 1, "action": "build_granary" }], "expect": ["granaries == 1"] }
+  ]
+}

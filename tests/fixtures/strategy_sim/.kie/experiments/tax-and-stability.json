@@ -1,0 +1,14 @@
+{
+  "name": "tax-and-stability",
+  "question": "Does a higher starting tax rate raise more money without costing population?",
+  "hypothesis": {
+    "statement": "Starting at 30% tax ends with a larger treasury than starting at 15%.",
+    "metric": "treasury", "direction": "increase",
+    "control": { "tax_rate": 0.15 }, "treatment": { "tax_rate": 0.3 },
+    "min_relative_effect": 0.05
+  },
+  "base": { "scene": "res://sim/realm/realm_runner.tscn", "frames": 720, "params": { "drought_chance": 0.004 } },
+  "seeds": [1, 2, 3, 4, 5, 6],
+  "failure": [ { "metric": "deaths", "agg": "mean", "op": ">", "value": 500, "arm": "treatment" } ],
+  "budget": { "max_runs": 40, "max_seconds": 300 }
+}

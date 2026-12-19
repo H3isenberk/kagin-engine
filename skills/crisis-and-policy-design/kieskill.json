@@ -1,0 +1,76 @@
+{
+  "schema": "kieskill/1",
+  "name": "crisis-and-policy-design",
+  "version": "1.0.0",
+  "title": "Crises, laws and hard choices",
+  "description": "Design survival pressure, laws and crises where every option costs something: escalation, warnings, trade-offs and recovery.",
+  "keywords": [
+    "crisis",
+    "law",
+    "policy",
+    "decree",
+    "dilemma",
+    "hope",
+    "discontent",
+    "survival",
+    "hard choice",
+    "unrest",
+    "morale",
+    "event chain"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_futures",
+      "kie_causes",
+      "kie_balance",
+      "kie_context"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "crisis",
+        "law",
+        "policy",
+        "decree",
+        "dilemma",
+        "hope",
+        "discontent",
+        "survival",
+        "hard choice",
+        "unrest",
+        "morale",
+        "event chain"
+      ],
+      "files": [
+        "**/events*",
+        "**/laws*",
+        "**/policy*"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "write a law system where each decree has a cost",
+      "expect_activate": true
+    },
+    {
+      "task": "design a survival crisis with rising discontent",
+      "expect_activate": true
+    },
+    {
+      "task": "compress the normal map textures",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

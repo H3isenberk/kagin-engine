@@ -1,0 +1,21 @@
+.DS_Store
+*.o
+*.os
+*.obj
+*.pyc
+.sconsign*.dblite
+node_modules/
+/build/
+/.kie-home/
+# KIE local caches (project config in .kie/*.json, skills, scenarios and knowledge stay tracked)
+.kie/index/
+.kie/metrics/
+.kie/history.jsonl
+.kie/sim/results/
+.kie/tasks/
+.kie/context/sessions/
+# Godot caches inside fixtures
+.godot/
+.kie/forge/
+.kie/reports/
+.kie/hardware/

@@ -1,0 +1,73 @@
+{
+  "schema": "kieskill/1",
+  "name": "city-building-systems",
+  "version": "1.0.0",
+  "title": "City building systems",
+  "description": "Build city simulation: placement, roads and networks, services, zoning, citizens, traffic and upkeep at scale.",
+  "keywords": [
+    "city",
+    "building placement",
+    "road",
+    "zoning",
+    "traffic",
+    "citizen",
+    "service coverage",
+    "power grid",
+    "water network",
+    "housing",
+    "district"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_forge",
+      "kie_balance"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "city",
+        "building placement",
+        "road",
+        "zoning",
+        "traffic",
+        "citizen",
+        "service coverage",
+        "power grid",
+        "water network",
+        "housing",
+        "district"
+      ],
+      "files": [
+        "**/city/**",
+        "**/roads/**",
+        "**/buildings/**"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "add road placement and service coverage to the city",
+      "expect_activate": true
+    },
+    {
+      "task": "citizens get stuck in traffic",
+      "expect_activate": true
+    },
+    {
+      "task": "translate the credits screen",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

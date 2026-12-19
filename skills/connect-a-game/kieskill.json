@@ -1,0 +1,68 @@
+{
+  "schema": "kieskill/1",
+  "name": "connect-a-game",
+  "version": "1.0.0",
+  "title": "Connect a game to KIE",
+  "description": "Connect any Godot game to KIE's causes, futures, balance and time travel: run kie_connect, read the proofs, and fix what breaks them.",
+  "keywords": [
+    "connect",
+    "adapter",
+    "twin.json",
+    "kie_connect",
+    "deterministic",
+    "determinism",
+    "onboard",
+    "integrate kie",
+    "snapshot"
+  ],
+  "engine": {
+    "godot": ">=4.4"
+  },
+  "permissions": {
+    "tools": [
+      "kie_connect",
+      "kie_causes",
+      "kie_story"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "connect",
+        "adapter",
+        "twin.json",
+        "kie_connect",
+        "deterministic",
+        "determinism",
+        "onboard",
+        "integrate kie",
+        "snapshot"
+      ],
+      "files": [
+        "**/kie/adapter.gd",
+        "**/.kie/twin.json"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "connect this game to kie so it can explain failures",
+      "expect_activate": true
+    },
+    {
+      "task": "the determinism proof fails in kie/adapter.gd",
+      "expect_activate": true
+    },
+    {
+      "task": "paint the hud icons",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

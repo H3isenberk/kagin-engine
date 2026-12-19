@@ -1,0 +1,83 @@
+{
+  "schema": "kieskill/1",
+  "name": "blender-asset-pipeline",
+  "version": "1.0.0",
+  "title": "Blender asset pipeline with KIE",
+  "description": "Inspect, check and export Blender (.blend) assets for Godot through the blender_* tools: poly counts, materials, asset lint, glTF export, links that re-export on save.",
+  "keywords": [
+    "blender",
+    "blend",
+    "gltf",
+    "glb",
+    "mesh",
+    "polycount",
+    "triangles",
+    "tris"
+  ],
+  "engine": {
+    "godot": ">=4.3",
+    "blender": ">=4.2"
+  },
+  "permissions": {
+    "tools": [
+      "blender_status",
+      "blender_scene_info",
+      "blender_asset_lint",
+      "blender_export_gltf",
+      "blender_link",
+      "blender_links",
+      "blender_sync",
+      "blender_open",
+      "godot_resource_info",
+      "godot_errors"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "blender",
+        "blend",
+        "gltf",
+        "glb",
+        "mesh",
+        "polycount",
+        "triangles",
+        "tris"
+      ],
+      "files": [
+        "**/*.blend",
+        "**/*.glb",
+        "**/*.gltf"
+      ]
+    }
+  },
+  "resources": [
+    {
+      "path": "reference/godot-import.md",
+      "description": "How Godot imports .blend and glTF files, import hints, and what to check after a reimport."
+    }
+  ],
+  "tests": [
+    {
+      "task": "export the crate model from blender to the game",
+      "expect_activate": true
+    },
+    {
+      "task": "how many triangles does the tank mesh have",
+      "expect_activate": true
+    },
+    {
+      "task": "balance the tax rate in the economy simulation",
+      "expect_activate": false
+    },
+    {
+      "task": "food shortage logistics model",
+      "expect_activate": false
+    }
+  ]
+}

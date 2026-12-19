@@ -1,0 +1,73 @@
+{
+  "schema": "kieskill/1",
+  "name": "deterministic-simulation-testing",
+  "version": "1.0.0",
+  "title": "Deterministic simulation testing",
+  "description": "Make simulations reproducible and test them with kie sim: seeded RNG, fixed steps, state checkpoints, sweeps, baselines and divergence hunting.",
+  "keywords": [
+    "deterministic",
+    "determinism",
+    "simulation",
+    "seed",
+    "replay",
+    "desync",
+    "checkpoint",
+    "scenario",
+    "sweep",
+    "baseline",
+    "kie sim"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_sim_list",
+      "kie_sim_run",
+      "kie_rules_check",
+      "kie_history"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "deterministic",
+        "determinism",
+        "simulation",
+        "seed",
+        "replay",
+        "desync",
+        "checkpoint",
+        "scenario",
+        "sweep",
+        "baseline",
+        "kie sim"
+      ],
+      "files": [
+        "**/sim/**",
+        "**/.kie/scenarios/*.json"
+      ]
+    }
+  },
+  "resources": [
+    {
+      "path": "templates/scenario.json",
+      "description": "A scenario template to copy into .kie/scenarios."
+    }
+  ],
+  "tests": [
+    {
+      "task": "the economy desyncs between two runs with the same seed",
+      "expect_activate": true
+    },
+    {
+      "task": "add a main menu button",
+      "expect_activate": false
+    }
+  ]
+}

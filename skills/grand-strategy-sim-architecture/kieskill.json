@@ -1,0 +1,81 @@
+{
+  "schema": "kieskill/1",
+  "name": "grand-strategy-sim-architecture",
+  "version": "1.0.0",
+  "title": "Grand-strategy simulation architecture",
+  "description": "Design and change large turn- or tick-based strategy simulations: data layout, tick scheduling, sim/UI separation, saves, modding and scale.",
+  "keywords": [
+    "strategy",
+    "grand strategy",
+    "province",
+    "economy",
+    "population",
+    "tick",
+    "diplomacy",
+    "faction",
+    "map",
+    "realm",
+    "turn",
+    "provinces",
+    "taxes",
+    "tax",
+    "systems",
+    "monthly"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_knowledge_search",
+      "kie_sim_run",
+      "kie_rules_check"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "strategy",
+        "grand strategy",
+        "province",
+        "economy",
+        "population",
+        "tick",
+        "diplomacy",
+        "faction",
+        "map",
+        "realm",
+        "turn",
+        "provinces",
+        "taxes",
+        "tax",
+        "systems",
+        "monthly"
+      ],
+      "files": [
+        "**/sim/**",
+        "**/native/**"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "add a monthly tax collection system for provinces",
+      "expect_activate": true
+    },
+    {
+      "task": "fix the shader for the water",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {
+    "deterministic-simulation-testing": "^1.0.0"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "schema": "kieskill/1",
+  "name": "audio-and-adaptive-music",
+  "version": "1.0.0",
+  "title": "Audio and adaptive music",
+  "description": "Set up buses, ambience, adaptive music and voice limits so that sound carries information without becoming noise.",
+  "keywords": [
+    "audio",
+    "sound",
+    "music",
+    "ambience",
+    "mixer",
+    "bus",
+    "sfx",
+    "voice limit",
+    "adaptive music",
+    "volume"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "godot_scene_tree"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "audio",
+        "sound",
+        "music",
+        "ambience",
+        "mixer",
+        "bus",
+        "sfx",
+        "voice limit",
+        "adaptive music",
+        "volume"
+      ],
+      "files": [
+        "**/audio/**",
+        "**/*.ogg",
+        "**/*.wav"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "make the music adapt to the crisis level",
+      "expect_activate": true
+    },
+    {
+      "task": "too many sound effects play at once",
+      "expect_activate": true
+    },
+    {
+      "task": "add a new tax bracket",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,15 @@
+{
+  "name": "economy-baseline",
+  "scene": "res://sim/sim_runner.tscn",
+  "frames": 360,
+  "fixed_fps": 60,
+  "timeout_s": 120,
+  "seeds": [1, 2, 3, 4],
+  "params": { "tax_rate": [0.1, 0.3], "provinces": [24] },
+  "determinism": true,
+  "assert": [
+    { "metric": "population", "agg": "min", "op": ">", "value": 1000 },
+    { "metric": "unrest", "agg": "max", "op": "<=", "value": 1 }
+  ],
+  "baseline": { "metrics": ["population", "treasury"], "tolerance_pct": 5 }
+}

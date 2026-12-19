@@ -1,0 +1,396 @@
+{
+  "config": {
+    "districts": 16,
+    "households": 400,
+    "yield": 1.25,
+    "drought_chance": 0.04,
+    "drought_factor": 0.3,
+    "starve": 0.25,
+    "birth_rate": 0.0015,
+    "spoilage": 0.01,
+    "price": 2,
+    "agg_every": 4,
+    "focus_radius": 2,
+    "household_radius": 6,
+    "focus_every": 25,
+    "budget_people": null,
+    "cohort_edges": [
+      0.6,
+      0.7,
+      0.8,
+      0.81,
+      0.82,
+      0.83,
+      0.84,
+      0.85,
+      0.86,
+      0.87,
+      0.88,
+      0.89,
+      0.9,
+      0.91,
+      0.92,
+      0.93,
+      0.94,
+      0.95,
+      0.96,
+      0.97,
+      0.98,
+      0.99,
+      1,
+      1.01,
+      1.02,
+      1.03,
+      1.04,
+      1.05,
+      1.06,
+      1.1,
+      1.15,
+      1.3
+    ],
+    "household_noise": true,
+    "stream": 0
+  },
+  "ticks": 400,
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "people": 42497,
+  "modes": [
+    {
+      "mode": "entity (reference)",
+      "ms_per_tick": 0.7508,
+      "work_units_per_tick": 32653.9,
+      "transitions": 0,
+      "district_error": 0,
+      "conserved": true,
+      "max_residual": {
+        "food": 9.750737374737573e-14,
+        "wealth": 8.167662416930282e-14,
+        "population": 0
+      },
+      "totals": {
+        "population": {
+          "mean": 42613.63,
+          "rel_error": 0,
+          "ci95": 0
+        },
+        "food": {
+          "mean": 130805.33,
+          "rel_error": 0,
+          "ci95": 0
+        },
+        "wealth": {
+          "mean": 5449344.48,
+          "rel_error": 0,
+          "ci95": 0
+        },
+        "births": {
+          "mean": 19572.94,
+          "rel_error": 0,
+          "ci95": 0
+        },
+        "deaths": {
+          "mean": 2562.38,
+          "rel_error": 0,
+          "ci95": 0
+        }
+      }
+    },
+    {
+      "mode": "entity, other random stream (noise floor)",
+      "ms_per_tick": 0.75,
+      "work_units_per_tick": 32639.5,
+      "transitions": 0,
+      "district_error": 0.0226,
+      "conserved": true,
+      "max_residual": {
+        "food": 1.1715670870938103e-13,
+        "wealth": 5.388217173098794e-14,
+        "population": 0
+      },
+      "totals": {
+        "population": {
+          "mean": 42567.88,
+          "rel_error": -0.0011,
+          "ci95": 0.0029
+        },
+        "food": {
+          "mean": 130601.7,
+          "rel_error": -0.0016,
+          "ci95": 0.003
+        },
+        "wealth": {
+          "mean": 5448742.5,
+          "rel_error": -0.0001,
+          "ci95": 0.003
+        },
+        "births": {
+          "mean": 19555.81,
+          "rel_error": -0.0009,
+          "ci95": 0.0053
+        },
+        "deaths": {
+          "mean": 2591,
+          "rel_error": 0.0112,
+          "ci95": 0.0136
+        }
+      }
+    },
+    {
+      "mode": "adaptive",
+      "ms_per_tick": 0.6981,
+      "work_units_per_tick": 13357.3,
+      "transitions": 56,
+      "district_error": 0.0196,
+      "conserved": true,
+      "max_residual": {
+        "food": 6.647840913061815e-14,
+        "wealth": 7.940922936260934e-14,
+        "population": 0
+      },
+      "totals": {
+        "population": {
+          "mean": 42589.94,
+          "rel_error": -0.0006,
+          "ci95": 0.0032
+        },
+        "food": {
+          "mean": 130808.04,
+          "rel_error": 0,
+          "ci95": 0.003
+        },
+        "wealth": {
+          "mean": 5445940.25,
+          "rel_error": -0.0006,
+          "ci95": 0.0024
+        },
+        "births": {
+          "mean": 19539.44,
+          "rel_error": -0.0017,
+          "ci95": 0.0062
+        },
+        "deaths": {
+          "mean": 2552.56,
+          "rel_error": -0.0038,
+          "ci95": 0.0139
+        }
+      }
+    },
+    {
+      "mode": "household",
+      "ms_per_tick": 0.4917,
+      "work_units_per_tick": 6194.8,
+      "transitions": 16,
+      "district_error": 0.0211,
+      "conserved": true,
+      "max_residual": {
+        "food": 7.232083514194471e-14,
+        "wealth": 5.257533417824297e-14,
+        "population": 0
+      },
+      "totals": {
+        "population": {
+          "mean": 42525.94,
+          "rel_error": -0.0021,
+          "ci95": 0.0025
+        },
+        "food": {
+          "mean": 130469.63,
+          "rel_error": -0.0026,
+          "ci95": 0.0025
+        },
+        "wealth": {
+          "mean": 5436035.78,
+          "rel_error": -0.0024,
+          "ci95": 0.0024
+        },
+        "births": {
+          "mean": 19497.56,
+          "rel_error": -0.0039,
+          "ci95": 0.0058
+        },
+        "deaths": {
+          "mean": 2574.69,
+          "rel_error": 0.0048,
+          "ci95": 0.0201
+        }
+      }
+    },
+    {
+      "mode": "aggregate",
+      "ms_per_tick": 0.0655,
+      "work_units_per_tick": 284.3,
+      "transitions": 0,
+      "district_error": 0.0191,
+      "conserved": true,
+      "max_residual": {
+        "food": 4.44884412815865e-14,
+        "wealth": 7.547435139526229e-15,
+        "population": 0
+      },
+      "totals": {
+        "population": {
+          "mean": 42662.31,
+          "rel_error": 0.0011,
+          "ci95": 0.002
+        },
+        "food": {
+          "mean": 131194.38,
+          "rel_error": 0.003,
+          "ci95": 0.0023
+        },
+        "wealth": {
+          "mean": 5442840.29,
+          "rel_error": -0.0012,
+          "ci95": 0.0021
+        },
+        "births": {
+          "mean": 19515.19,
+          "rel_error": -0.003,
+          "ci95": 0.0037
+        },
+        "deaths": {
+          "mean": 2455.94,
+          "rel_error": -0.0415,
+          "ci95": 0.0124
+        }
+      }
+    },
+    {
+      "mode": "v1 adaptive",
+      "ms_per_tick": 0.4915,
+      "work_units_per_tick": 12315.4,
+      "transitions": 56,
+      "district_error": 0.1189,
+      "conserved": true,
+      "max_residual": {
+        "food": 0,
+        "wealth": 0,
+        "population": 0
+      },
+      "totals": {
+        "population": {
+          "mean": 37532.25,
+          "rel_error": -0.1192,
+          "ci95": 0.0029
+        },
+        "food": {
+          "mean": 114956.54,
+          "rel_error": -0.1212,
+          "ci95": 0.0026
+        },
+        "wealth": {
+          "mean": 4967347.77,
+          "rel_error": -0.0885,
+          "ci95": 0.0026
+        },
+        "births": {
+          "mean": 14308.81,
+          "rel_error": -0.2689,
+          "ci95": 0.0048
+        },
+        "deaths": {
+          "mean": 2379.63,
+          "rel_error": -0.0713,
+          "ci95": 0.0159
+        }
+      }
+    },
+    {
+      "mode": "v1 household",
+      "ms_per_tick": 0.3444,
+      "work_units_per_tick": 6050.3,
+      "transitions": 16,
+      "district_error": 0.1281,
+      "conserved": true,
+      "max_residual": {
+        "food": 0,
+        "wealth": 0,
+        "population": 0
+      },
+      "totals": {
+        "population": {
+          "mean": 37140.44,
+          "rel_error": -0.1284,
+          "ci95": 0.0018
+        },
+        "food": {
+          "mean": 113806.11,
+          "rel_error": -0.13,
+          "ci95": 0.0022
+        },
+        "wealth": {
+          "mean": 4908705.28,
+          "rel_error": -0.0992,
+          "ci95": 0.0021
+        },
+        "births": {
+          "mean": 14033.94,
+          "rel_error": -0.283,
+          "ci95": 0.0033
+        },
+        "deaths": {
+          "mean": 2496.56,
+          "rel_error": -0.0257,
+          "ci95": 0.011
+        }
+      }
+    },
+    {
+      "mode": "v1 aggregate",
+      "ms_per_tick": 0.0261,
+      "work_units_per_tick": 16,
+      "transitions": 0,
+      "district_error": 0.0932,
+      "conserved": true,
+      "max_residual": {
+        "food": 0,
+        "wealth": 0,
+        "population": 0
+      },
+      "totals": {
+        "population": {
+          "mean": 46554,
+          "rel_error": 0.0925,
+          "ci95": 0.003
+        },
+        "food": {
+          "mean": 144018.98,
+          "rel_error": 0.101,
+          "ci95": 0.0031
+        },
+        "wealth": {
+          "mean": 5183613.5,
+          "rel_error": -0.0488,
+          "ci95": 0.0031
+        },
+        "births": {
+          "mean": 20950.94,
+          "rel_error": 0.0704,
+          "ci95": 0.0038
+        },
+        "deaths": {
+          "mean": 0,
+          "rel_error": -1,
+          "ci95": 0.0264
+        }
+      }
+    }
+  ]
+}

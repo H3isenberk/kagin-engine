@@ -1,0 +1,17 @@
+{
+  "rules": [
+    { "id": "sim-no-ui", "severity": "error", "description": "Simulation code must not depend on presentation code.",
+      "check": { "type": "forbid_dependency", "from": "sim/**", "to": "ui/**", "message": "sim/ must not load ui/" } },
+    { "id": "sim-seeded-rng", "severity": "error", "description": "Simulation randomness must come from a seeded RandomNumberGenerator, never the global randf()/randi().",
+      "check": { "type": "forbid_pattern", "files": "sim/**/*.gd", "pattern": "(^|[^._a-zA-Z])(randf|randi|randf_range|randi_range|randomize)\\(", "message": "use the economy's seeded RandomNumberGenerator" } },
+    { "id": "sim-no-wallclock", "severity": "error", "description": "Simulation state must not read wall-clock time.",
+      "check": { "type": "forbid_pattern", "files": "sim/{economy,province}.gd", "pattern": "Time\\.get_|OS\\.get_ticks", "message": "wall-clock time breaks determinism" } },
+    { "id": "gd-size", "severity": "warn", "description": "Keep GDScript files reviewable.",
+      "check": { "type": "max_lines", "files": "**/*.gd", "max": 600 } },
+    { "id": "vendored-addon", "severity": "error", "description": "addons/kie_sim is vendored from KIE; update it there, not here.",
+      "check": { "type": "forbid_path", "files": "addons/kie_sim/**" } },
+    { "id": "sim-tested", "severity": "warn", "description": "Simulation scripts need a headless test.",
+      "check": { "type": "require_test", "files": "sim/{economy,province}.gd", "tests": "tests/test_*.gd" } },
+    { "id": "fixed-point", "description": "The C++ core uses 16.16 fixed point (native/src/fixed_math.h); never use float or double in SimCore state." }
+  ]
+}

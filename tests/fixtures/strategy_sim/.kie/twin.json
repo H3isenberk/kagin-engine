@@ -1,0 +1,88 @@
+{
+  "name": "realm",
+  "scene": "res://sim/realm/realm_runner.tscn",
+  "snapshot": {
+    "in": "--kie-snapshot-in",
+    "out": "--kie-snapshot-out",
+    "at": "--kie-snapshot-at"
+  },
+  "params": {
+    "provinces": {
+      "type": "integer",
+      "min": 2,
+      "max": 4096,
+      "default": 16,
+      "structural": true
+    },
+    "tax_rate": {
+      "type": "number",
+      "min": 0,
+      "max": 0.6,
+      "default": 0.15
+    },
+    "granary": {
+      "type": "boolean",
+      "default": true
+    },
+    "transport_capacity": {
+      "type": "number",
+      "min": 0,
+      "max": 1000,
+      "default": 40
+    },
+    "drought_chance": {
+      "type": "number",
+      "min": 0,
+      "max": 0.1,
+      "default": 0.002,
+      "kind": "world"
+    },
+    "drought_length": {
+      "type": "integer",
+      "min": 1,
+      "max": 365,
+      "default": 45,
+      "kind": "world"
+    },
+    "treasury_target": {
+      "type": "number",
+      "min": 0,
+      "max": 100000,
+      "default": 400
+    },
+    "policy": {
+      "type": "enum",
+      "values": [
+        "council",
+        "economist",
+        "conservative",
+        "aggressive",
+        "random",
+        "beginner",
+        "exploit"
+      ],
+      "default": "council"
+    }
+  },
+  "metrics": [
+    "population",
+    "food",
+    "treasury",
+    "tax_rate",
+    "unrest",
+    "deaths",
+    "riots",
+    "crises",
+    "granary",
+    "tick_us"
+  ],
+  "timeout_s": 120,
+  "chronos": true,
+  "failure": "crises > 0",
+  "objectives": {
+    "crises": "min",
+    "deaths": "min",
+    "riots": "min",
+    "treasury": "max"
+  }
+}

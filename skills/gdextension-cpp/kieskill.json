@@ -1,0 +1,69 @@
+{
+  "schema": "kieskill/1",
+  "name": "gdextension-cpp",
+  "version": "1.0.0",
+  "title": "GDExtension C++",
+  "description": "Build and change GDExtension C++ code for Godot 4: class registration, method binding, memory rules, builds and ABI pins.",
+  "keywords": [
+    "gdextension",
+    "cpp",
+    "c++",
+    "godot-cpp",
+    "native",
+    "binding",
+    "scons",
+    "extension"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_search",
+      "kie_rules_check"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "gdextension",
+        "cpp",
+        "c++",
+        "godot-cpp",
+        "native",
+        "binding",
+        "scons",
+        "extension"
+      ],
+      "files": [
+        "**/*.cpp",
+        "**/*.h",
+        "**/*.hpp",
+        "**/*.gdextension",
+        "**/SConstruct"
+      ]
+    }
+  },
+  "resources": [
+    {
+      "path": "reference/troubleshooting.md",
+      "description": "Common GDExtension load and build errors and their causes."
+    }
+  ],
+  "tests": [
+    {
+      "task": "bind a new C++ method in the gdextension",
+      "expect_activate": true
+    },
+    {
+      "task": "make the menu fade in",
+      "expect_activate": false
+    }
+  ]
+}

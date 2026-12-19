@@ -1,0 +1,18 @@
+{
+  "name": "realm-conservation",
+  "description": "Population, food and treasury are conserved by the realm's ledger; unrest stays in [0,1]; no negative food.",
+  "cases": 24,
+  "seed": 11,
+  "ticks": [30, 720],
+  "checks": ["population_conserved", "food_conserved", "treasury_conserved", "unrest_in_range", "no_negative_food", "population_positive"],
+  "params": {
+    "provinces": { "min": 2, "max": 64 },
+    "tax_rate": {},
+    "granary": {},
+    "transport_capacity": {},
+    "drought_chance": {},
+    "drought_length": {}
+  },
+  "budget": { "max_runs": 160, "max_seconds": 400 },
+  "jobs": 3
+}

@@ -1,0 +1,69 @@
+{
+  "schema": "kieskill/1",
+  "name": "game-security-and-mod-safety",
+  "version": "1.0.0",
+  "title": "Security for games and mods",
+  "description": "Protect players from harmful saves, mods and network input, and keep keys and personal data out of the game.",
+  "keywords": [
+    "security",
+    "mod",
+    "modding",
+    "exploit file",
+    "untrusted",
+    "sandbox",
+    "api key",
+    "personal data",
+    "cheat",
+    "workshop"
+  ],
+  "engine": {
+    "godot": ">=4.3"
+  },
+  "permissions": {
+    "tools": [
+      "kie_context",
+      "kie_rules_check"
+    ],
+    "filesystem": "read",
+    "exec": false,
+    "network": false
+  },
+  "context": {
+    "instructions": "SKILL.md",
+    "load": "on-demand",
+    "triggers": {
+      "keywords": [
+        "security",
+        "mod",
+        "modding",
+        "exploit file",
+        "untrusted",
+        "sandbox",
+        "api key",
+        "personal data",
+        "cheat",
+        "workshop"
+      ],
+      "files": [
+        "**/mods/**",
+        "**/workshop/**"
+      ]
+    }
+  },
+  "resources": [],
+  "tests": [
+    {
+      "task": "load workshop mods safely",
+      "expect_activate": true
+    },
+    {
+      "task": "api key is stored in the client, fix the security",
+      "expect_activate": true
+    },
+    {
+      "task": "animate the flag on the castle",
+      "expect_activate": false
+    }
+  ],
+  "dependencies": {}
+}

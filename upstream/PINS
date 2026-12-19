@@ -1,0 +1,5 @@
+# Pinned upstream revisions for KIE. One line per submodule: name tag commit
+# tools/check-pins.sh fails if a submodule's checked-out commit differs from this file.
+# Change a pin only through a deliberate upgrade, recorded in docs/STATUS.md.
+godot   4.8-stable  6b1d9928daae3867beddb1110a99468b4b09cf34
+t3code  v0.1.16     64fe9a63cd58b36bf61ef950796c1a2f7fcfcbff

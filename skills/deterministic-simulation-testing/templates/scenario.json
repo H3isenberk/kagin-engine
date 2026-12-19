@@ -1,0 +1,12 @@
+{
+  "name": "my-scenario",
+  "scene": "res://sim/sim_runner.tscn",
+  "frames": 600,
+  "fixed_fps": 60,
+  "timeout_s": 120,
+  "seeds": [1, 2, 3],
+  "params": { "tax_rate": [0.1, 0.2, 0.3] },
+  "determinism": true,
+  "assert": [ { "metric": "population", "agg": "min", "op": ">", "value": 0 } ],
+  "baseline": { "metrics": ["population"], "tolerance_pct": 5 }
+}

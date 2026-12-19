@@ -1,0 +1,2639 @@
+{
+  "repository": "godot-cpp",
+  "head": "7d69bf214ce5f4bd2a75ce9047f606bdd536e679",
+  "tasks": 40,
+  "skipped_recent": 0,
+  "budget": 8000,
+  "token_method": "estimated, 4 characters per token",
+  "cost": {
+    "indexed_files": 158,
+    "first_index_ms": 262,
+    "median_reindex_ms": 67,
+    "median_history_ms": 156,
+    "peak_rss_mb": 217
+  },
+  "summary": {
+    "navigation": {
+      "mean_recall": 0.79,
+      "mean_precision": 0.064,
+      "mean_tokens": 171417,
+      "median_tokens": 146910,
+      "mean_items": 37.3,
+      "median_ms": 39.1
+    },
+    "lexical": {
+      "mean_recall": 0.711,
+      "mean_precision": 0.113,
+      "mean_tokens": 42697,
+      "median_tokens": 42015,
+      "mean_items": 10,
+      "median_ms": 1
+    },
+    "symbol": {
+      "mean_recall": 0.707,
+      "mean_precision": 0.11,
+      "mean_tokens": 42802,
+      "median_tokens": 42000,
+      "mean_items": 10,
+      "median_ms": 0.9
+    },
+    "v3": {
+      "mean_recall": 0.762,
+      "mean_recall_content": 0.762,
+      "mean_precision": 0.103,
+      "mean_tokens": 7365,
+      "median_tokens": 7929,
+      "mean_items": 11.9,
+      "median_ms": 3.9,
+      "mean_redundancy": 0.065,
+      "tasks_all_gold_found": 28,
+      "tasks_no_gold_found": 7
+    },
+    "hybrid": {
+      "mean_recall": 0.854,
+      "mean_recall_content": 0.854,
+      "mean_precision": 0.075,
+      "mean_tokens": 7834,
+      "median_tokens": 7979,
+      "mean_items": 18.9,
+      "median_ms": 138.9,
+      "mean_redundancy": 0.058,
+      "tasks_all_gold_found": 31,
+      "tasks_no_gold_found": 2
+    },
+    "adaptive": {
+      "mean_recall": 0.927,
+      "mean_recall_content": 0.834,
+      "mean_precision": 0.045,
+      "mean_tokens": 6733,
+      "median_tokens": 6807,
+      "mean_items": 38.3,
+      "median_ms": 144.9,
+      "mean_redundancy": 0.048,
+      "tasks_all_gold_found": 36,
+      "tasks_no_gold_found": 2
+    }
+  },
+  "rows": [
+    {
+      "commit": "fe87d75ad4",
+      "task": "Reduce unnecessary include in `callable_custom.hpp`",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 130765,
+          "items": 10,
+          "ms": 46.9
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 54704,
+          "items": 10,
+          "ms": 3.2
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 54704,
+          "items": 10,
+          "ms": 2.5
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.14285714285714285,
+          "tokens": 4915,
+          "items": 7,
+          "ms": 5.3,
+          "recall_content": 1,
+          "content_items": 7,
+          "redundancy": 0.078,
+          "confidence": 0.43,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.0625,
+          "tokens": 7986,
+          "items": 16,
+          "ms": 223.9,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.073,
+          "confidence": 0.56,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.03225806451612903,
+          "tokens": 6463,
+          "items": 31,
+          "ms": 242.9,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.059,
+          "confidence": 0.56,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "5d1aa75ac0",
+      "task": "SCons: Add hook file to dependency list",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.007692307692307693,
+          "tokens": 450102,
+          "items": 130,
+          "ms": 48.8
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 14646,
+          "items": 10,
+          "ms": 1.2
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 14646,
+          "items": 10,
+          "ms": 1.1
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.06666666666666667,
+          "tokens": 7953,
+          "items": 15,
+          "ms": 4.9,
+          "recall_content": 1,
+          "content_items": 15,
+          "redundancy": 0.077,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05263157894736842,
+          "tokens": 7981,
+          "items": 19,
+          "ms": 176.5,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.091,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.02,
+          "tokens": 7221,
+          "items": 50,
+          "ms": 148,
+          "recall_content": 1,
+          "content_items": 14,
+          "redundancy": 0.076,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "b5b5b024a5",
+      "task": "Add visionOS platform support",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.02857142857142857,
+          "tokens": 185301,
+          "items": 35,
+          "ms": 40.6
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 18828,
+          "items": 10,
+          "ms": 0.9
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 25101,
+          "items": 10,
+          "ms": 0.8
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.0625,
+          "tokens": 7862,
+          "items": 16,
+          "ms": 2,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.087,
+          "confidence": 0.75,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05,
+          "tokens": 7927,
+          "items": 20,
+          "ms": 45,
+          "recall_content": 1,
+          "content_items": 20,
+          "redundancy": 0.073,
+          "confidence": 0.75,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.038461538461538464,
+          "tokens": 5880,
+          "items": 26,
+          "ms": 52.4,
+          "recall_content": 1,
+          "content_items": 14,
+          "redundancy": 0.076,
+          "confidence": 0.75,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "c15e68518a",
+      "task": "Add `Vector4` and `Vector4i` to `TypedDictionary`",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.024390243902439025,
+          "tokens": 249908,
+          "items": 41,
+          "ms": 39.2
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 66387,
+          "items": 10,
+          "ms": 0.9
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 39314,
+          "items": 10,
+          "ms": 0.9
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.08333333333333333,
+          "tokens": 7895,
+          "items": 12,
+          "ms": 2.5,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.041,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05263157894736842,
+          "tokens": 7769,
+          "items": 19,
+          "ms": 74.2,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.025,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.043478260869565216,
+          "tokens": 6058,
+          "items": 23,
+          "ms": 89.5,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.028,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "947aaab0d1",
+      "task": "Sync `Color` OKHSL API with upstream Godot.",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 0.5,
+          "precision": 0.03571428571428571,
+          "tokens": 201920,
+          "items": 28,
+          "ms": 42.2
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 56822,
+          "items": 10,
+          "ms": 1.7
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 40144,
+          "items": 10,
+          "ms": 1.7
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.16666666666666666,
+          "tokens": 5926,
+          "items": 12,
+          "ms": 2.6,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.036,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.09523809523809523,
+          "tokens": 7971,
+          "items": 21,
+          "ms": 190.9,
+          "recall_content": 1,
+          "content_items": 21,
+          "redundancy": 0.037,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.046511627906976744,
+          "tokens": 6807,
+          "items": 43,
+          "ms": 149.9,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.03,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "3fdee18642",
+      "task": "Always ignore `-Wunused-but-set-parameter` in `binder_common.hpp`",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.05263157894736842,
+          "tokens": 178678,
+          "items": 19,
+          "ms": 35.8
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 65288,
+          "items": 10,
+          "ms": 1.3
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 65288,
+          "items": 10,
+          "ms": 1.4
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.1111111111111111,
+          "tokens": 7646,
+          "items": 9,
+          "ms": 3.9,
+          "recall_content": 1,
+          "content_items": 9,
+          "redundancy": 0.082,
+          "confidence": 0.41,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.047619047619047616,
+          "tokens": 7999,
+          "items": 21,
+          "ms": 200.4,
+          "recall_content": 1,
+          "content_items": 21,
+          "redundancy": 0.075,
+          "confidence": 0.41,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.027777777777777776,
+          "tokens": 6833,
+          "items": 36,
+          "ms": 237.7,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.073,
+          "confidence": 0.41,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "238c810fbb",
+      "task": "Add no-copy versions of `TextServer::shaped_text_{get_glyphs,sort_logical,get_ellipsis_gly",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 109618,
+          "items": 11,
+          "ms": 43.3
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 18612,
+          "items": 10,
+          "ms": 2.2
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 18612,
+          "items": 10,
+          "ms": 3
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.08333333333333333,
+          "tokens": 7979,
+          "items": 12,
+          "ms": 9,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.056,
+          "confidence": 0,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05,
+          "tokens": 7989,
+          "items": 20,
+          "ms": 195.2,
+          "recall_content": 1,
+          "content_items": 20,
+          "redundancy": 0.034,
+          "confidence": 0,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.0196078431372549,
+          "tokens": 6831,
+          "items": 51,
+          "ms": 194.8,
+          "recall_content": 1,
+          "content_items": 14,
+          "redundancy": 0.03,
+          "confidence": 0,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "621dd8fb15",
+      "task": "Prefer `gcc-ar` and `gcc-ranlib` and warn if falling back to `ar` with LTO",
+      "gold": 4,
+      "s": {
+        "navigation": {
+          "recall": 0.75,
+          "precision": 0.17647058823529413,
+          "tokens": 49626,
+          "items": 17,
+          "ms": 42.8
+        },
+        "lexical": {
+          "recall": 0.25,
+          "precision": 0.1,
+          "tokens": 28929,
+          "items": 10,
+          "ms": 0.8
+        },
+        "symbol": {
+          "recall": 0.25,
+          "precision": 0.1,
+          "tokens": 28929,
+          "items": 10,
+          "ms": 0.6
+        },
+        "v3": {
+          "recall": 0.75,
+          "precision": 0.25,
+          "tokens": 7935,
+          "items": 12,
+          "ms": 3.6,
+          "recall_content": 0.75,
+          "content_items": 12,
+          "redundancy": 0.099,
+          "confidence": 0.4,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 0.75,
+          "precision": 0.16666666666666666,
+          "tokens": 7944,
+          "items": 18,
+          "ms": 83.1,
+          "recall_content": 0.75,
+          "content_items": 18,
+          "redundancy": 0.065,
+          "confidence": 0.4,
+          "missed_ranked": 1
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.07547169811320754,
+          "tokens": 7315,
+          "items": 53,
+          "ms": 94.8,
+          "recall_content": 0.75,
+          "content_items": 13,
+          "redundancy": 0.07,
+          "confidence": 0.4,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "562110274e",
+      "task": "Update for Godot 4.8",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.00684931506849315,
+          "tokens": 455128,
+          "items": 146,
+          "ms": 43.9
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 33616,
+          "items": 10,
+          "ms": 0.8
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 33616,
+          "items": 10,
+          "ms": 0.4
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7957,
+          "items": 16,
+          "ms": 3.1,
+          "recall_content": 0,
+          "content_items": 16,
+          "redundancy": 0.061,
+          "confidence": 0.18,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05263157894736842,
+          "tokens": 7979,
+          "items": 19,
+          "ms": 209.4,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.088,
+          "confidence": 0.18,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.019230769230769232,
+          "tokens": 7644,
+          "items": 52,
+          "ms": 171.1,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.051,
+          "confidence": 0.18,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "5da3fdc08e",
+      "task": "Fix alignment of `RID` and `Packed*Array` on 32-bit x86 (Linux).",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.0625,
+          "tokens": 77694,
+          "items": 16,
+          "ms": 40.7
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 32803,
+          "items": 10,
+          "ms": 1
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 36166,
+          "items": 10,
+          "ms": 0.9
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7893,
+          "items": 11,
+          "ms": 5.3,
+          "recall_content": 0,
+          "content_items": 11,
+          "redundancy": 0.037,
+          "confidence": 0.69,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05263157894736842,
+          "tokens": 7906,
+          "items": 19,
+          "ms": 111.8,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.034,
+          "confidence": 0.69,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.018867924528301886,
+          "tokens": 7404,
+          "items": 53,
+          "ms": 105,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.01,
+          "confidence": 0.69,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "a8eb3ba48b",
+      "task": "Fix copy assignment operators for generated Variant classes causing memory corruption on s",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.047619047619047616,
+          "tokens": 84497,
+          "items": 21,
+          "ms": 37.9
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 52256,
+          "items": 10,
+          "ms": 1.5
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 52500,
+          "items": 10,
+          "ms": 4.4
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.07692307692307693,
+          "tokens": 7984,
+          "items": 13,
+          "ms": 6.1,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.089,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05555555555555555,
+          "tokens": 7974,
+          "items": 18,
+          "ms": 224.6,
+          "recall_content": 1,
+          "content_items": 18,
+          "redundancy": 0.087,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.019230769230769232,
+          "tokens": 7514,
+          "items": 52,
+          "ms": 189.9,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.086,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "79c37b21bd",
+      "task": "Fix for hot reload crash",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.125,
+          "tokens": 106308,
+          "items": 8,
+          "ms": 39.1
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 42015,
+          "items": 10,
+          "ms": 1.6
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 42015,
+          "items": 10,
+          "ms": 1.3
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7918,
+          "items": 10,
+          "ms": 4.4,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.082,
+          "confidence": 0.87,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05555555555555555,
+          "tokens": 7971,
+          "items": 18,
+          "ms": 103.2,
+          "recall_content": 1,
+          "content_items": 18,
+          "redundancy": 0.05,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.03225806451612903,
+          "tokens": 6457,
+          "items": 31,
+          "ms": 95.6,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.047,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "796b38c73b",
+      "task": "SCons: Add `production=yes` option to use recommended production settings",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.16666666666666666,
+          "tokens": 13323,
+          "items": 6,
+          "ms": 39.9
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 14696,
+          "items": 10,
+          "ms": 0.7
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 14673,
+          "items": 10,
+          "ms": 0.7
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.05,
+          "tokens": 7819,
+          "items": 20,
+          "ms": 1.8,
+          "recall_content": 1,
+          "content_items": 20,
+          "redundancy": 0.077,
+          "confidence": 0.6,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.047619047619047616,
+          "tokens": 7979,
+          "items": 21,
+          "ms": 51.1,
+          "recall_content": 1,
+          "content_items": 21,
+          "redundancy": 0.059,
+          "confidence": 0.71,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.045454545454545456,
+          "tokens": 5864,
+          "items": 22,
+          "ms": 47.9,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.052,
+          "confidence": 0.71,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "1ab9e06e4c",
+      "task": "Reduce binary size by removing unused functions (even when not using LTO)",
+      "gold": 6,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 430246,
+          "items": 117,
+          "ms": 38.1
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.3,
+          "tokens": 15311,
+          "items": 10,
+          "ms": 0.8
+        },
+        "symbol": {
+          "recall": 0.3333333333333333,
+          "precision": 0.2,
+          "tokens": 45352,
+          "items": 10,
+          "ms": 0.7
+        },
+        "v3": {
+          "recall": 0.5,
+          "precision": 0.21428571428571427,
+          "tokens": 7977,
+          "items": 14,
+          "ms": 3.4,
+          "recall_content": 0.5,
+          "content_items": 14,
+          "redundancy": 0.059,
+          "confidence": 0.74,
+          "missed_ranked": 2
+        },
+        "hybrid": {
+          "recall": 0.8333333333333334,
+          "precision": 0.2631578947368421,
+          "tokens": 7976,
+          "items": 19,
+          "ms": 139.4,
+          "recall_content": 0.8333333333333334,
+          "content_items": 19,
+          "redundancy": 0.07,
+          "confidence": 0.85,
+          "missed_ranked": 1
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.11538461538461539,
+          "tokens": 7377,
+          "items": 52,
+          "ms": 125.6,
+          "recall_content": 0.5,
+          "content_items": 12,
+          "redundancy": 0.05,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "60e16b4688",
+      "task": "Add missing AABB constructor with 6 `real_t` values",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.029411764705882353,
+          "tokens": 230667,
+          "items": 34,
+          "ms": 33.2
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 6574,
+          "items": 10,
+          "ms": 1.3
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 6574,
+          "items": 10,
+          "ms": 1.5
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 0,
+          "items": 0,
+          "ms": 1.3,
+          "recall_content": 0,
+          "content_items": 0,
+          "redundancy": 0,
+          "confidence": null,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7893,
+          "items": 19,
+          "ms": 152.5,
+          "recall_content": 0,
+          "content_items": 19,
+          "redundancy": 0.144,
+          "confidence": null,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.01818181818181818,
+          "tokens": 7761,
+          "items": 55,
+          "ms": 137.6,
+          "recall_content": 0,
+          "content_items": 15,
+          "redundancy": 0.117,
+          "confidence": null,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "3b9156e2b6",
+      "task": "Reduce binary size used for loading method binds",
+      "gold": 5,
+      "s": {
+        "navigation": {
+          "recall": 0.4,
+          "precision": 0.18181818181818182,
+          "tokens": 68343,
+          "items": 11,
+          "ms": 34
+        },
+        "lexical": {
+          "recall": 0.4,
+          "precision": 0.2,
+          "tokens": 56129,
+          "items": 10,
+          "ms": 0.8
+        },
+        "symbol": {
+          "recall": 0.4,
+          "precision": 0.2,
+          "tokens": 56129,
+          "items": 10,
+          "ms": 0.6
+        },
+        "v3": {
+          "recall": 0.4,
+          "precision": 0.16666666666666666,
+          "tokens": 7853,
+          "items": 12,
+          "ms": 3.4,
+          "recall_content": 0.4,
+          "content_items": 12,
+          "redundancy": 0.115,
+          "confidence": 0.85,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 0.4,
+          "precision": 0.125,
+          "tokens": 7996,
+          "items": 16,
+          "ms": 130.6,
+          "recall_content": 0.4,
+          "content_items": 16,
+          "redundancy": 0.043,
+          "confidence": 0.85,
+          "missed_ranked": 1
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.09803921568627451,
+          "tokens": 7945,
+          "items": 51,
+          "ms": 152.6,
+          "recall_content": 0.4,
+          "content_items": 11,
+          "redundancy": 0.039,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "c4a382eb2f",
+      "task": "Linux: Remove unused code from standard C++ libraries with `use_static_cpp=yes`",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.09090909090909091,
+          "tokens": 28691,
+          "items": 11,
+          "ms": 37.6
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 18776,
+          "items": 10,
+          "ms": 1.3
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 18776,
+          "items": 10,
+          "ms": 1.1
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.07692307692307693,
+          "tokens": 7929,
+          "items": 13,
+          "ms": 4,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.042,
+          "confidence": 0.54,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.043478260869565216,
+          "tokens": 7979,
+          "items": 23,
+          "ms": 137.5,
+          "recall_content": 1,
+          "content_items": 23,
+          "redundancy": 0.078,
+          "confidence": 0.54,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.02564102564102564,
+          "tokens": 6552,
+          "items": 39,
+          "ms": 153.8,
+          "recall_content": 1,
+          "content_items": 15,
+          "redundancy": 0.073,
+          "confidence": 0.54,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "f9ec4f121c",
+      "task": "Extract BitField definition so it can be included in Object",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.10526315789473684,
+          "tokens": 183748,
+          "items": 19,
+          "ms": 37.2
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 65150,
+          "items": 10,
+          "ms": 0.9
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 68435,
+          "items": 10,
+          "ms": 0.9
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.13333333333333333,
+          "tokens": 7913,
+          "items": 15,
+          "ms": 4.8,
+          "recall_content": 1,
+          "content_items": 15,
+          "redundancy": 0.04,
+          "confidence": 0.78,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.09523809523809523,
+          "tokens": 7980,
+          "items": 21,
+          "ms": 157.2,
+          "recall_content": 1,
+          "content_items": 21,
+          "redundancy": 0.051,
+          "confidence": 0.91,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.08,
+          "tokens": 6059,
+          "items": 25,
+          "ms": 149.3,
+          "recall_content": 1,
+          "content_items": 15,
+          "redundancy": 0.029,
+          "confidence": 0.91,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "0d92eaa21c",
+      "task": "web: Use wasm-exceptions when exceptions are enabled",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.07692307692307693,
+          "tokens": 43275,
+          "items": 13,
+          "ms": 32.4
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 37854,
+          "items": 10,
+          "ms": 0.6
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 25474,
+          "items": 10,
+          "ms": 0.4
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.08333333333333333,
+          "tokens": 7941,
+          "items": 12,
+          "ms": 2.2,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.093,
+          "confidence": 0.88,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.043478260869565216,
+          "tokens": 7983,
+          "items": 23,
+          "ms": 48.6,
+          "recall_content": 1,
+          "content_items": 23,
+          "redundancy": 0.055,
+          "confidence": 0.88,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.029411764705882353,
+          "tokens": 6357,
+          "items": 34,
+          "ms": 83.1,
+          "recall_content": 1,
+          "content_items": 15,
+          "redundancy": 0.048,
+          "confidence": 0.88,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "576f038e89",
+      "task": "Allow templated class instantiations to compile as GDCLASS",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.058823529411764705,
+          "tokens": 168220,
+          "items": 17,
+          "ms": 35.8
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 35745,
+          "items": 10,
+          "ms": 1.1
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 35745,
+          "items": 10,
+          "ms": 1.5
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.08333333333333333,
+          "tokens": 7991,
+          "items": 12,
+          "ms": 3.8,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.035,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05,
+          "tokens": 7976,
+          "items": 20,
+          "ms": 71.2,
+          "recall_content": 1,
+          "content_items": 20,
+          "redundancy": 0.024,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.05263157894736842,
+          "tokens": 5774,
+          "items": 19,
+          "ms": 49.6,
+          "recall_content": 1,
+          "content_items": 14,
+          "redundancy": 0.021,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "b3a47610f4",
+      "task": "Fix links for the contributing docs refactor.",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.09090909090909091,
+          "tokens": 28633,
+          "items": 11,
+          "ms": 41.5
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 24895,
+          "items": 10,
+          "ms": 0.7
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 24895,
+          "items": 10,
+          "ms": 0.5
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.16666666666666666,
+          "tokens": 2949,
+          "items": 6,
+          "ms": 1.1,
+          "recall_content": 1,
+          "content_items": 6,
+          "redundancy": 0.102,
+          "confidence": 0.89,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.09090909090909091,
+          "tokens": 4493,
+          "items": 11,
+          "ms": 14.1,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.125,
+          "confidence": 0.89,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.09090909090909091,
+          "tokens": 4493,
+          "items": 11,
+          "ms": 16.1,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.125,
+          "confidence": 0.89,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "f34efd361c",
+      "task": "Always swap in generated move operator",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.020833333333333332,
+          "tokens": 271323,
+          "items": 48,
+          "ms": 33.1
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 67935,
+          "items": 10,
+          "ms": 0.8
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 69904,
+          "items": 10,
+          "ms": 0.6
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 7946,
+          "items": 10,
+          "ms": 4.2,
+          "recall_content": 1,
+          "content_items": 10,
+          "redundancy": 0.156,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05263157894736842,
+          "tokens": 7988,
+          "items": 19,
+          "ms": 124.4,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.034,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.018867924528301886,
+          "tokens": 7401,
+          "items": 53,
+          "ms": 144.9,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.018,
+          "confidence": 0.85,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "6b647d58ee",
+      "task": "Fix looking for `extension_api.json` with custom `gdextension_dir`",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.06666666666666667,
+          "tokens": 146910,
+          "items": 15,
+          "ms": 41.1
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 127516,
+          "items": 10,
+          "ms": 1.7
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 128197,
+          "items": 10,
+          "ms": 1.4
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.09090909090909091,
+          "tokens": 7905,
+          "items": 11,
+          "ms": 6.2,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.064,
+          "confidence": 0.29,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05,
+          "tokens": 7997,
+          "items": 20,
+          "ms": 133.1,
+          "recall_content": 1,
+          "content_items": 20,
+          "redundancy": 0.044,
+          "confidence": 0.4,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.020833333333333332,
+          "tokens": 7661,
+          "items": 48,
+          "ms": 121.9,
+          "recall_content": 1,
+          "content_items": 14,
+          "redundancy": 0.042,
+          "confidence": 0.4,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "1215c0a8fc",
+      "task": "add missing defs.hpp header",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 127301,
+          "items": 37,
+          "ms": 38.2
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 53871,
+          "items": 10,
+          "ms": 0.9
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 53871,
+          "items": 10,
+          "ms": 0.6
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7030,
+          "items": 10,
+          "ms": 2.5,
+          "recall_content": 0,
+          "content_items": 10,
+          "redundancy": 0.076,
+          "confidence": 0.93,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7986,
+          "items": 18,
+          "ms": 191.4,
+          "recall_content": 0,
+          "content_items": 18,
+          "redundancy": 0.073,
+          "confidence": 0.93,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 6723,
+          "items": 36,
+          "ms": 152.2,
+          "recall_content": 0,
+          "content_items": 11,
+          "redundancy": 0.071,
+          "confidence": 0.93,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "01da61ef2c",
+      "task": "Use a temp file for ARCOM to fix command line too long errors",
+      "gold": 4,
+      "s": {
+        "navigation": {
+          "recall": 0.25,
+          "precision": 0.014084507042253521,
+          "tokens": 225374,
+          "items": 71,
+          "ms": 37.8
+        },
+        "lexical": {
+          "recall": 0.5,
+          "precision": 0.2,
+          "tokens": 28562,
+          "items": 10,
+          "ms": 1.1
+        },
+        "symbol": {
+          "recall": 0.5,
+          "precision": 0.2,
+          "tokens": 28562,
+          "items": 10,
+          "ms": 0.8
+        },
+        "v3": {
+          "recall": 0.5,
+          "precision": 0.18181818181818182,
+          "tokens": 7886,
+          "items": 11,
+          "ms": 3.9,
+          "recall_content": 0.5,
+          "content_items": 11,
+          "redundancy": 0.035,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.5,
+          "precision": 0.1111111111111111,
+          "tokens": 7896,
+          "items": 18,
+          "ms": 134.4,
+          "recall_content": 0.5,
+          "content_items": 18,
+          "redundancy": 0.044,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 0.5,
+          "precision": 0.04081632653061224,
+          "tokens": 7319,
+          "items": 49,
+          "ms": 127.5,
+          "recall_content": 0.5,
+          "content_items": 14,
+          "redundancy": 0.033,
+          "confidence": 0.87,
+          "missed_ranked": 2
+        }
+      }
+    },
+    {
+      "commit": "c20b61fcc1",
+      "task": "SCons: Add `p` alias for `platform`",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.047619047619047616,
+          "tokens": 155404,
+          "items": 21,
+          "ms": 32.3
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 14198,
+          "items": 10,
+          "ms": 0.8
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 21246,
+          "items": 10,
+          "ms": 0.7
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.05555555555555555,
+          "tokens": 7989,
+          "items": 18,
+          "ms": 2.1,
+          "recall_content": 1,
+          "content_items": 18,
+          "redundancy": 0.079,
+          "confidence": 0.45,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.043478260869565216,
+          "tokens": 7999,
+          "items": 23,
+          "ms": 142.5,
+          "recall_content": 1,
+          "content_items": 23,
+          "redundancy": 0.067,
+          "confidence": 0.45,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.038461538461538464,
+          "tokens": 5929,
+          "items": 26,
+          "ms": 134.4,
+          "recall_content": 1,
+          "content_items": 14,
+          "redundancy": 0.043,
+          "confidence": 0.56,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "fba3efaf6a",
+      "task": "Remove text from README saying v10 is beta",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.05263157894736842,
+          "tokens": 145117,
+          "items": 19,
+          "ms": 35.8
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 14622,
+          "items": 10,
+          "ms": 0.7
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 14622,
+          "items": 10,
+          "ms": 0.5
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.08333333333333333,
+          "tokens": 4460,
+          "items": 12,
+          "ms": 0.9,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.058,
+          "confidence": 0.9,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.06666666666666667,
+          "tokens": 6374,
+          "items": 15,
+          "ms": 29.9,
+          "recall_content": 1,
+          "content_items": 15,
+          "redundancy": 0.056,
+          "confidence": 0.9,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.07692307692307693,
+          "tokens": 5309,
+          "items": 13,
+          "ms": 26.1,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.061,
+          "confidence": 0.9,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "8b7cbbb910",
+      "task": "In tests, remove the word \"example\" to avoid confusion",
+      "gold": 5,
+      "s": {
+        "navigation": {
+          "recall": 0.4,
+          "precision": 0.13333333333333333,
+          "tokens": 65559,
+          "items": 15,
+          "ms": 38.9
+        },
+        "lexical": {
+          "recall": 0.8,
+          "precision": 0.4,
+          "tokens": 19999,
+          "items": 10,
+          "ms": 0.7
+        },
+        "symbol": {
+          "recall": 0.8,
+          "precision": 0.4,
+          "tokens": 19999,
+          "items": 10,
+          "ms": 0.5
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.2631578947368421,
+          "tokens": 7988,
+          "items": 19,
+          "ms": 3.1,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.049,
+          "confidence": 0.7,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.20833333333333334,
+          "tokens": 7969,
+          "items": 24,
+          "ms": 64.4,
+          "recall_content": 1,
+          "content_items": 24,
+          "redundancy": 0.064,
+          "confidence": 0.7,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.15151515151515152,
+          "tokens": 6072,
+          "items": 33,
+          "ms": 59.4,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.053,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "f44bed54ad",
+      "task": "Don't end ext_wrappers.gen.inc macros with a backslash-newline",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.011764705882352941,
+          "tokens": 330551,
+          "items": 85,
+          "ms": 39.2
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 69017,
+          "items": 10,
+          "ms": 1.8
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 69017,
+          "items": 10,
+          "ms": 1.6
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.08333333333333333,
+          "tokens": 7921,
+          "items": 12,
+          "ms": 5.7,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.068,
+          "confidence": 0.41,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.06666666666666667,
+          "tokens": 7982,
+          "items": 15,
+          "ms": 147.4,
+          "recall_content": 1,
+          "content_items": 15,
+          "redundancy": 0.143,
+          "confidence": 0.54,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.02,
+          "tokens": 7574,
+          "items": 50,
+          "ms": 145.1,
+          "recall_content": 1,
+          "content_items": 10,
+          "redundancy": 0.124,
+          "confidence": 0.54,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "d93a37b366",
+      "task": "Ensure `Variant`'s are 8-byte aligned",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.03125,
+          "tokens": 220509,
+          "items": 32,
+          "ms": 41.6
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 43452,
+          "items": 10,
+          "ms": 1.1
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 43452,
+          "items": 10,
+          "ms": 1
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 7989,
+          "items": 10,
+          "ms": 5.6,
+          "recall_content": 1,
+          "content_items": 10,
+          "redundancy": 0.054,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.058823529411764705,
+          "tokens": 7956,
+          "items": 17,
+          "ms": 133.9,
+          "recall_content": 1,
+          "content_items": 17,
+          "redundancy": 0.023,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.019230769230769232,
+          "tokens": 7644,
+          "items": 52,
+          "ms": 126,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.012,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "9d050a9433",
+      "task": "Require 'api_version' and allow extensions to provide a default",
+      "gold": 3,
+      "s": {
+        "navigation": {
+          "recall": 0.6666666666666666,
+          "precision": 0.01639344262295082,
+          "tokens": 425513,
+          "items": 122,
+          "ms": 40.6
+        },
+        "lexical": {
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "tokens": 49632,
+          "items": 10,
+          "ms": 0.9
+        },
+        "symbol": {
+          "recall": 0.6666666666666666,
+          "precision": 0.2,
+          "tokens": 49632,
+          "items": 10,
+          "ms": 1
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.2727272727272727,
+          "tokens": 7913,
+          "items": 11,
+          "ms": 9.5,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.053,
+          "confidence": 0.69,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.14285714285714285,
+          "tokens": 7983,
+          "items": 21,
+          "ms": 123.2,
+          "recall_content": 1,
+          "content_items": 21,
+          "redundancy": 0.033,
+          "confidence": 0.69,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.061224489795918366,
+          "tokens": 7113,
+          "items": 49,
+          "ms": 122.8,
+          "recall_content": 0.6666666666666666,
+          "content_items": 15,
+          "redundancy": 0.017,
+          "confidence": 0.69,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "4027147905",
+      "task": "Add hook system for binding generation",
+      "gold": 2,
+      "s": {
+        "navigation": {
+          "recall": 0.5,
+          "precision": 0.08333333333333333,
+          "tokens": 26739,
+          "items": 12,
+          "ms": 36.7
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 59967,
+          "items": 10,
+          "ms": 1
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.2,
+          "tokens": 59967,
+          "items": 10,
+          "ms": 0.7
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.18181818181818182,
+          "tokens": 7950,
+          "items": 11,
+          "ms": 5.9,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.048,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.10526315789473684,
+          "tokens": 7989,
+          "items": 19,
+          "ms": 68.1,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.032,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.058823529411764705,
+          "tokens": 6514,
+          "items": 34,
+          "ms": 63,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.024,
+          "confidence": 0.84,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "1f546a54d6",
+      "task": "Add `Mutex` from upstream Godot, and put the upstream `Mutex` into `CoreBind`.",
+      "gold": 5,
+      "s": {
+        "navigation": {
+          "recall": 0.8,
+          "precision": 0.12903225806451613,
+          "tokens": 179596,
+          "items": 31,
+          "ms": 35.5
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 42000,
+          "items": 10,
+          "ms": 1.2
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 42000,
+          "items": 10,
+          "ms": 1.7
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7983,
+          "items": 8,
+          "ms": 4.1,
+          "recall_content": 0,
+          "content_items": 8,
+          "redundancy": 0.117,
+          "confidence": 0.29,
+          "missed_ranked": 1
+        },
+        "hybrid": {
+          "recall": 0.2,
+          "precision": 0.058823529411764705,
+          "tokens": 7934,
+          "items": 17,
+          "ms": 148.1,
+          "recall_content": 0.2,
+          "content_items": 17,
+          "redundancy": 0.069,
+          "confidence": 0.55,
+          "missed_ranked": 2
+        },
+        "adaptive": {
+          "recall": 0.6,
+          "precision": 0.058823529411764705,
+          "tokens": 7297,
+          "items": 51,
+          "ms": 151,
+          "recall_content": 0.2,
+          "content_items": 11,
+          "redundancy": 0.034,
+          "confidence": 0.55,
+          "missed_ranked": 1
+        }
+      }
+    },
+    {
+      "commit": "32dc551ea3",
+      "task": "Replace all `godot::` with `::godot::`",
+      "gold": 7,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.04794520547945205,
+          "tokens": 448916,
+          "items": 146,
+          "ms": 37
+        },
+        "lexical": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 49023,
+          "items": 10,
+          "ms": 0.6
+        },
+        "symbol": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 52696,
+          "items": 10,
+          "ms": 0.4
+        },
+        "v3": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 7697,
+          "items": 12,
+          "ms": 2.8,
+          "recall_content": 0,
+          "content_items": 12,
+          "redundancy": 0.043,
+          "confidence": 0.53,
+          "missed_ranked": 3
+        },
+        "hybrid": {
+          "recall": 0.14285714285714285,
+          "precision": 0.05,
+          "tokens": 7956,
+          "items": 20,
+          "ms": 198.4,
+          "recall_content": 0.14285714285714285,
+          "content_items": 20,
+          "redundancy": 0.028,
+          "confidence": 0.53,
+          "missed_ranked": 2
+        },
+        "adaptive": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 5618,
+          "items": 15,
+          "ms": 206,
+          "recall_content": 0,
+          "content_items": 12,
+          "redundancy": 0.021,
+          "confidence": 0.53,
+          "missed_ranked": 2
+        }
+      }
+    },
+    {
+      "commit": "47e758fca3",
+      "task": "Fix missing Infinity/NaN handling in bindings generator",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 0,
+          "precision": 0,
+          "tokens": 56256,
+          "items": 15,
+          "ms": 39.5
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 61280,
+          "items": 10,
+          "ms": 0.9
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 64145,
+          "items": 10,
+          "ms": 1.1
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.07692307692307693,
+          "tokens": 7959,
+          "items": 13,
+          "ms": 2.5,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.052,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.0625,
+          "tokens": 7881,
+          "items": 16,
+          "ms": 58.6,
+          "recall_content": 1,
+          "content_items": 16,
+          "redundancy": 0.041,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.037037037037037035,
+          "tokens": 6087,
+          "items": 27,
+          "ms": 57.7,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.031,
+          "confidence": 0.83,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "d38fef5f11",
+      "task": "Fix VARIANT_ENUM_CAST to support enum class",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.02127659574468085,
+          "tokens": 245751,
+          "items": 47,
+          "ms": 45.4
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 71953,
+          "items": 10,
+          "ms": 0.9
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 71953,
+          "items": 10,
+          "ms": 0.5
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 7966,
+          "items": 10,
+          "ms": 3.8,
+          "recall_content": 1,
+          "content_items": 10,
+          "redundancy": 0.082,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05555555555555555,
+          "tokens": 7950,
+          "items": 18,
+          "ms": 138.9,
+          "recall_content": 1,
+          "content_items": 18,
+          "redundancy": 0.037,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.019230769230769232,
+          "tokens": 7366,
+          "items": 52,
+          "ms": 166.7,
+          "recall_content": 1,
+          "content_items": 12,
+          "redundancy": 0.033,
+          "confidence": 0.87,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "e65e9ad80d",
+      "task": "Delete `operator=(const m_class &p_rval)` on wrapper classes",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.09090909090909091,
+          "tokens": 58053,
+          "items": 11,
+          "ms": 37.6
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 57498,
+          "items": 10,
+          "ms": 1.3
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 58395,
+          "items": 10,
+          "ms": 4.2
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.058823529411764705,
+          "tokens": 7997,
+          "items": 17,
+          "ms": 4,
+          "recall_content": 1,
+          "content_items": 17,
+          "redundancy": 0.045,
+          "confidence": 0.38,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05,
+          "tokens": 7893,
+          "items": 20,
+          "ms": 179.7,
+          "recall_content": 1,
+          "content_items": 20,
+          "redundancy": 0.069,
+          "confidence": 0.38,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.034482758620689655,
+          "tokens": 6454,
+          "items": 29,
+          "ms": 170,
+          "recall_content": 1,
+          "content_items": 15,
+          "redundancy": 0.036,
+          "confidence": 0.38,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "ce03221f61",
+      "task": "Sync `AHashMap` with upstream Godot.",
+      "gold": 1,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.08333333333333333,
+          "tokens": 72734,
+          "items": 12,
+          "ms": 37.2
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 42990,
+          "items": 10,
+          "ms": 1
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.1,
+          "tokens": 42990,
+          "items": 10,
+          "ms": 0.7
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.09090909090909091,
+          "tokens": 7961,
+          "items": 11,
+          "ms": 5.7,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.046,
+          "confidence": 0.9,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.05263157894736842,
+          "tokens": 7999,
+          "items": 19,
+          "ms": 209.4,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.032,
+          "confidence": 0.9,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.03333333333333333,
+          "tokens": 6561,
+          "items": 30,
+          "ms": 216.5,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.027,
+          "confidence": 0.9,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "e5b89fbebf",
+      "task": "Sync `HashMap` with upstream Godot. Add `SortList` and `alloc_static_zeroed`.",
+      "gold": 3,
+      "s": {
+        "navigation": {
+          "recall": 0.3333333333333333,
+          "precision": 0.0625,
+          "tokens": 91331,
+          "items": 16,
+          "ms": 41.5
+        },
+        "lexical": {
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "tokens": 41531,
+          "items": 10,
+          "ms": 1.5
+        },
+        "symbol": {
+          "recall": 0.3333333333333333,
+          "precision": 0.1,
+          "tokens": 41531,
+          "items": 10,
+          "ms": 1.5
+        },
+        "v3": {
+          "recall": 0.3333333333333333,
+          "precision": 0.09090909090909091,
+          "tokens": 7957,
+          "items": 11,
+          "ms": 5.8,
+          "recall_content": 0.3333333333333333,
+          "content_items": 11,
+          "redundancy": 0.037,
+          "confidence": 0.57,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 0.3333333333333333,
+          "precision": 0.05263157894736842,
+          "tokens": 7996,
+          "items": 19,
+          "ms": 192.6,
+          "recall_content": 0.3333333333333333,
+          "content_items": 19,
+          "redundancy": 0.028,
+          "confidence": 0.57,
+          "missed_ranked": 2
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.06818181818181818,
+          "tokens": 7374,
+          "items": 44,
+          "ms": 160.7,
+          "recall_content": 0.3333333333333333,
+          "content_items": 12,
+          "redundancy": 0.02,
+          "confidence": 0.57,
+          "missed_ranked": 0
+        }
+      }
+    },
+    {
+      "commit": "52fcc9f6c2",
+      "task": "Sync `LocalVector` with upstream Godot.",
+      "gold": 3,
+      "s": {
+        "navigation": {
+          "recall": 1,
+          "precision": 0.17647058823529413,
+          "tokens": 89044,
+          "items": 17,
+          "ms": 41.8
+        },
+        "lexical": {
+          "recall": 1,
+          "precision": 0.3,
+          "tokens": 32800,
+          "items": 10,
+          "ms": 0.9
+        },
+        "symbol": {
+          "recall": 1,
+          "precision": 0.3,
+          "tokens": 32800,
+          "items": 10,
+          "ms": 0.7
+        },
+        "v3": {
+          "recall": 1,
+          "precision": 0.2727272727272727,
+          "tokens": 7866,
+          "items": 11,
+          "ms": 1.7,
+          "recall_content": 1,
+          "content_items": 11,
+          "redundancy": 0.051,
+          "confidence": 0.95,
+          "missed_ranked": 0
+        },
+        "hybrid": {
+          "recall": 1,
+          "precision": 0.15789473684210525,
+          "tokens": 7988,
+          "items": 19,
+          "ms": 153.5,
+          "recall_content": 1,
+          "content_items": 19,
+          "redundancy": 0.036,
+          "confidence": 0.95,
+          "missed_ranked": 0
+        },
+        "adaptive": {
+          "recall": 1,
+          "precision": 0.0967741935483871,
+          "tokens": 6707,
+          "items": 31,
+          "ms": 163.6,
+          "recall_content": 1,
+          "content_items": 13,
+          "redundancy": 0.024,
+          "confidence": 0.95,
+          "missed_ranked": 0
+        }
+      }
+    }
+  ]
+}
