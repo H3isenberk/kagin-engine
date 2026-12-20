@@ -8,7 +8,9 @@ Most of the tools are the command line, and several of them also work with an un
 > **Early version (0.1).** Built and tested on Linux x86_64 and macOS 15 with an Intel processor. Apple Silicon has not been
 > tried and Windows is not supported. What was tested and what was not: [docs/STATUS.md](docs/STATUS.md).
 
-![A watchtower built from a JSON recipe, seen from four sides](docs/examples/model-studio/watchtower.jpg)
+![A story report: the world as a map, what happened and when, and how population, food and unrest developed until the crisis](docs/examples/story-report-world.png)
+
+*A page written by `kie story` about the sample game: a realm that runs into a crisis at tick 633.*
 
 ## What it does
 
@@ -24,6 +26,11 @@ changing one thing each time.
 | Which choices are no real choice? | `kie balance` |
 | Where do goods come from, get stuck, run out? | `kie xray` |
 | Show me, on one page | `kie story` ([an example page](docs/examples/story-report.html); download it to open it) |
+
+![A table of changes: without droughts the crisis does not happen, a conservative council delays it, and the other changes make no difference or bring it earlier](docs/examples/story-report-causes.png)
+
+*The same page: 67 replays of that world, one change at a time. Here only better luck would have prevented the crisis; one policy would
+have delayed it.*
 
 More: [docs/CAUSAL_LAB.md](docs/CAUSAL_LAB.md)
 
@@ -44,6 +51,10 @@ KIE two missing patterns. The other needed a repaired line and a small hand-writ
 - **Model Studio:** agents build 3D models in Blender from a JSON recipe. KIE checks for floating parts and returns pictures
   ([docs/MODEL_STUDIO.md](docs/MODEL_STUDIO.md)).
 - **30 skills** on topics such as economies, city building, combat, saves, shaders and accessibility ([skills/](skills/README.md)).
+
+![A watchtower built from a JSON recipe, seen from four sides](docs/examples/model-studio/watchtower.jpg)
+
+*A model built by Model Studio from a recipe.*
 
 Nothing is sent anywhere by KIE itself. The agent you choose talks to its own provider.
 
