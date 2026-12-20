@@ -1,6 +1,6 @@
 {
   "name": "@kagin/kie",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "KIE command line and MCP server: engine bridge client, context compiler, skills, project knowledge, rules, simulation and review workflows.",
   "type": "module",

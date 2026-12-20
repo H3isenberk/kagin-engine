@@ -17,11 +17,12 @@ import { spawn } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { cpus, tmpdir } from "node:os";
 import { mkdtempSync } from "node:fs";
-import { basename, join, resolve } from "node:path";
+import { basename, delimiter, join, resolve } from "node:path";
 import { recordHistory } from "../knowledge/knowledge.mjs";
 
 export function resolveGodot(workspace) {
-  if (process.env.KIE_GODOT) return process.env.KIE_GODOT;
+  // A macOS app bundle is accepted too: the program is inside it.
+  if (process.env.KIE_GODOT) return process.env.KIE_GODOT.replace(/\.app\/?$/, ".app/Contents/MacOS/Godot");
   const kieRoot = process.env.KIE_ROOT ?? resolve(new URL("../../../../", import.meta.url).pathname);
   const bin = join(kieRoot, "upstream", "godot", "bin");
   if (existsSync(bin)) {
@@ -34,6 +35,15 @@ export function resolveGodot(workspace) {
     if (pick[0]) return join(bin, pick[0], "Contents", "MacOS", "Godot");
   }
   return "godot";
+}
+
+/** Stops with advice when there is no Godot to run, instead of failing later on a missing result. */
+export function requireGodot(godot) {
+  const found = /[\\/]/.test(godot)
+    ? existsSync(godot)
+    : (process.env.PATH ?? "").split(delimiter).some((d) => d && (existsSync(join(d, godot)) || existsSync(join(d, `${godot}.exe`))));
+  if (!found) throw new Error(`Godot was not found (${godot}). Set KIE_GODOT to your Godot editor, for example: export KIE_GODOT=/Applications/Godot.app  (or build the KIE editor: tools/build-editor.sh)`);
+  return godot;
 }
 
 /**
@@ -206,7 +216,7 @@ export async function runScenario(workspace, nameOrPath, { record = false, jobs 
   if (record) scenario.record = true;
   const projectDir = checkRunTarget(workspace, scenario);
   if (!existsSync(join(projectDir, "project.godot"))) throw new Error(`No project.godot in ${projectDir}`);
-  const exe = godot ?? resolveGodot(workspace);
+  const exe = requireGodot(godot ?? resolveGodot(workspace));
   const seeds = scenario.seeds ?? [0];
   const combos = sweep(scenario.params);
   // Automated playtesting: an input plan (replayed events and/or a seeded bot) goes to the

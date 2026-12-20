@@ -9,7 +9,7 @@
 import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { checkRunTarget, resolveGodot, runOnce } from "../sim/sim.mjs";
+import { checkRunTarget, resolveGodot, requireGodot, runOnce } from "../sim/sim.mjs";
 import { loadAdapter, validateParams } from "../twin/twin.mjs";
 import { recordHistory } from "../knowledge/knowledge.mjs";
 
@@ -109,7 +109,7 @@ async function pool(items, jobs, fn) {
 export async function runProof(ws, spec, { godot = null, log = () => {} } = {}) {
   const adapter = loadAdapter(ws);
   validateSpec(spec, adapter);
-  const exe = godot ?? resolveGodot(ws);
+  const exe = requireGodot(godot ?? resolveGodot(ws));
   const projectDir = checkRunTarget(ws, { scene: adapter.scene, timeout_s: adapter.timeout_s });
   const started = Date.now();
   const maxRuns = spec.budget?.max_runs ?? 400;

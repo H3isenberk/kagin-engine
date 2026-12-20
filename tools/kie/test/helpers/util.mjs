@@ -16,10 +16,13 @@ export function git(dir, ...args) {
   return execFileSync("git", ["-C", dir, "-c", "user.name=t", "-c", "user.email=t@t", ...args], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] });
 }
 
-/** Copy a fixture into a fresh git repository. */
+// What KIE writes into a project while it is used: someone may have tried the sample game first.
+const GENERATED = /\/\.kie\/(index|metrics|chronos|reports|tasks|context\/|sim\/|blender|history\.jsonl)/;
+
+/** Copy a fixture into a fresh git repository, without what earlier runs left in it. */
 export function fixtureRepo(name) {
   const dir = join(tmp(), name);
-  cpSync(join(FIXTURES, name), dir, { recursive: true, filter: (s) => !s.includes(`${name}/.godot`) && !s.includes("/.kie/index") });
+  cpSync(join(FIXTURES, name), dir, { recursive: true, filter: (s) => !s.includes(`${name}/.godot`) && !GENERATED.test(s) });
   git(dir, "init", "-q", "-b", "main");
   git(dir, "add", "-A");
   git(dir, "commit", "-q", "-m", "fixture");

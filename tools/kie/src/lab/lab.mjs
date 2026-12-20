@@ -20,7 +20,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
 import { recordEpisode, recordHistory } from "../knowledge/knowledge.mjs";
-import { runOnce, resolveGodot, checkRunTarget } from "../sim/sim.mjs";
+import { runOnce, resolveGodot, requireGodot, checkRunTarget } from "../sim/sim.mjs";
 import { mean, paired } from "./stats.mjs";
 
 const OPS = { ">": (a, b) => a > b, ">=": (a, b) => a >= b, "<": (a, b) => a < b, "<=": (a, b) => a <= b, "==": (a, b) => a === b };
@@ -74,7 +74,7 @@ export async function runExperiment(workspace, nameOrPath, { godot = null, jobs 
   workspace = resolve(workspace);
   const x = loadExperiment(workspace, nameOrPath);
   validateExperiment(x);
-  const exe = godot ?? resolveGodot(workspace);
+  const exe = requireGodot(godot ?? resolveGodot(workspace));
   const projectDir = checkRunTarget(workspace, { project: x.base.project, scene: x.base.scene, script: x.base.script, frames: x.base.frames, timeout_s: x.base.timeout_s });
   const h = x.hypothesis;
   const alpha = h.alpha ?? 0.05;

@@ -433,10 +433,12 @@ void KieLabDock::_notification(int p_what) {
 
 String KieLabDock::_workspace() const {
 	// Nearest folder with .kie/ or .git above the project, else the project folder (same rule as the CLI).
+	// KIE's own data folder (~/.kie) does not make the home directory a workspace.
+	String home = KieSupervisor::get_kie_home().simplify_path();
 	String dir = ProjectSettings::get_singleton()->globalize_path("res://").trim_suffix("/");
 	String d = dir;
 	while (!d.is_empty() && d != "/") {
-		if (DirAccess::exists(d.path_join(".kie")) || DirAccess::exists(d.path_join(".git")) || FileAccess::exists(d.path_join(".git"))) {
+		if ((DirAccess::exists(d.path_join(".kie")) && d.path_join(".kie") != home) || DirAccess::exists(d.path_join(".git")) || FileAccess::exists(d.path_join(".git"))) {
 			return d;
 		}
 		String up = d.get_base_dir();

@@ -3,5 +3,6 @@
 .kie/metrics/
 .kie/history.jsonl
 .kie/sim/results/
+.kie/sim/world/
 .kie/tasks/
 .kie/context/

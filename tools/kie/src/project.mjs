@@ -1,5 +1,6 @@
 // Locate the Godot project and repository a command operates on.
 import { existsSync, readdirSync, readFileSync, realpathSync, statSync } from "node:fs";
+import { homedir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { execFileSync } from "node:child_process";
 
@@ -29,10 +30,18 @@ export function findProject(start = process.cwd()) {
   }
 }
 
-/** Workspace root: the Git repository root if any, else the project root, else `start`. */
+/**
+ * Workspace root: the nearest folder with .kie/ or .git at or above `start` (so a game in a subfolder
+ * of a repository keeps its own .kie/), else the project root, else `start`. KIE's own data folder in
+ * the home directory (~/.kie) does not make the home directory a workspace.
+ */
 export function findWorkspace(start = process.cwd()) {
-  const git = findUp(start, ".git");
-  return git ?? findUp(start, "project.godot") ?? resolve(start);
+  const own = new Set([join(homedir(), ".kie"), resolve(process.env.KIE_HOME ?? join(homedir(), ".kie"))]);
+  for (let dir = resolve(start); ; dir = dirname(dir)) {
+    if (existsSync(join(dir, ".git")) || (existsSync(join(dir, ".kie")) && !own.has(join(dir, ".kie")))) return dir;
+    if (dirname(dir) === dir) break;
+  }
+  return findUp(start, "project.godot") ?? resolve(start);
 }
 
 export function gitHead(dir) {

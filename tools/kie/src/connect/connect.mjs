@@ -14,7 +14,7 @@ import { defaultJobs } from "../causes/causes.mjs";
 import { branch, record, removeTimeline } from "../chronos/chronos.mjs";
 import { recordHistory } from "../knowledge/knowledge.mjs";
 import { findProject } from "../project.mjs";
-import { pool, resolveGodot } from "../sim/sim.mjs";
+import { pool, resolveGodot, requireGodot } from "../sim/sim.mjs";
 import { loadAdapter } from "../twin/twin.mjs";
 import { findCandidates, findHazards, planAdapter, readProject } from "./scan.mjs";
 
@@ -114,7 +114,7 @@ async function probe(godot, proj, n, frames) {
 export async function connect(ws, { sim = null, step = null, force = false, check = true, godot = null, ticks = 240, log = () => {} } = {}) {
   const proj = findProject(ws);
   if (!proj) throw new Error("No Godot project (project.godot) here, above, or in one direct subfolder.");
-  godot ??= resolveGodot(ws);
+  godot = requireGodot(godot ?? resolveGodot(ws));
   const twin = join(ws, ".kie", "twin.json"), file = join(proj, "kie", "adapter.gd");
   const done = [], guesses = [];
   if ((existsSync(twin) || existsSync(file)) && !force) {
@@ -221,7 +221,7 @@ export async function connect(ws, { sim = null, step = null, force = false, chec
 export async function checkConnection(ws, { godot = null, ticks = 240, jobs = defaultJobs(), log = () => {}, plan = null, project = null } = {}) {
   const a = loadAdapter(ws);
   const proj = findProject(ws);
-  godot ??= resolveGodot(ws);
+  godot = requireGodot(godot ?? resolveGodot(ws));
   // A prime distance: at a round tick such as 120, hidden counters ("every 5th day") would be in step by chance.
   const prime = (n) => { for (let i = 2; i * i <= n; i++) if (n % i === 0) return false; return n > 1; };
   let every = Math.max(2, Math.floor(ticks / 4));

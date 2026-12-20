@@ -14,7 +14,7 @@ import { renderReport } from "../src/report/report.mjs";
 import { tellStory } from "../src/report/story.mjs";
 import { findProject, findWorkspace } from "../src/project.mjs";
 import { listTimelines } from "../src/chronos/chronos.mjs";
-import { runScenario } from "../src/sim/sim.mjs";
+import { requireGodot, resolveGodot, runScenario } from "../src/sim/sim.mjs";
 
 const skip = godotBinary() ? false : "no KIE Godot build on this machine (set KIE_GODOT)";
 const ADAPTER = { params: { size: { type: "integer", min: 1, max: 9, structural: true }, tax: { type: "number", min: 0, max: 1, default: 0.2 }, store: { type: "boolean", default: true }, rain: { type: "number", min: 0, max: 1, default: 0, kind: "world" }, mode: { type: "enum", values: ["a", "b", "c"], default: "a" } } };
@@ -65,6 +65,30 @@ test("report: one file, no network, and names from a trace cannot become markup"
   assert.ok(!/(src|href)=["']?https?:/.test(html) && !/innerHTML/.test(html));
   assert.ok(!html.includes("/*KIE_DATA*/"));
   assert.deepEqual(foldChain([{ type: "a", t: 1 }, { type: "a", t: 4 }, { type: "b", t: 5 }]).map((c) => [c.type, c.from, c.to, c.count]), [["a", 1, 4, 2], ["b", 5, 5, 1]]);
+});
+
+test("a missing Godot is named with advice; a macOS app bundle is accepted", () => {
+  assert.throws(() => requireGodot("/no/such/godot"), /Set KIE_GODOT/);
+  assert.throws(() => requireGodot("no-such-godot-program"), /Set KIE_GODOT/);
+  assert.equal(requireGodot(process.execPath), process.execPath);
+  const before = process.env.KIE_GODOT;
+  process.env.KIE_GODOT = "/Applications/Godot.app";
+  try { assert.equal(resolveGodot("."), "/Applications/Godot.app/Contents/MacOS/Godot"); }
+  finally { if (before === undefined) delete process.env.KIE_GODOT; else process.env.KIE_GODOT = before; }
+});
+
+test("a game in a subfolder of a repository uses its own .kie/; the data folder in the home directory is not a workspace", () => {
+  const dir = tmp("ws-");
+  writeFiles(dir, { ".git/HEAD": "", "games/a/project.godot": "", "games/a/.kie/twin.json": "{}", "games/a/sim/x.gd": "", "games/b/project.godot": "" });
+  assert.equal(findWorkspace(join(dir, "games/a")), join(dir, "games/a"));
+  assert.equal(findWorkspace(join(dir, "games/a/sim")), join(dir, "games/a"));
+  assert.equal(findWorkspace(join(dir, "games/b")), dir, "no .kie/ of its own: the repository");
+  const home = tmp("home-");
+  writeFiles(home, { ".kie/skills/x": "", "game/project.godot": "" });
+  const before = process.env.KIE_HOME;
+  process.env.KIE_HOME = join(home, ".kie");
+  try { assert.equal(findWorkspace(join(home, "game")), join(home, "game")); }
+  finally { if (before === undefined) delete process.env.KIE_HOME; else process.env.KIE_HOME = before; }
 });
 
 test("a game in a subfolder is found from the repository root; two candidates are not guessed at", () => {
